@@ -13,8 +13,8 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 ## Music and videos (newest first)
 - Every release lives in **one file**: `assets/js/releases.js`. It fills the Music page and the music row on the home page.
 - To add a new release, add **one line at the top** of the list (newest first). Use the number from the end of its Apple Music link as `id`.
-- Each release automatically gets **Listen** (album.link: every platform), **Apple Music** and **iTunes** (buy) buttons.
-- Videos come straight from his YouTube uploads playlist, so new uploads appear first automatically.
+- Tapping a release opens album.link, which lists every platform (Spotify, Apple Music, iTunes to buy, TIDAL and more).
+- Videos live in `assets/js/videos.js` (newest first). To add one, paste one line at the top with the code after "v=" in its YouTube link.
 
 ## Brand
 - **For now, black and gold only.** All colours and fonts live in the `:root` block at the top of `assets/css/style.css`. To restyle the whole site, change them there.

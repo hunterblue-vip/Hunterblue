@@ -3,7 +3,7 @@
 //   id    = the number at the end of the Apple Music link (music.apple.com/.../album/name/THIS-NUMBER)
 //   type  = "Single", "EP" or "Album"
 //   cover = optional picture in assets/img/ (leave it out and a black-and-gold title card is shown)
-// Each release gets three buttons: Listen (every platform), Apple Music and iTunes (buy).
+// Tapping a release opens a page with every platform: Spotify, Apple Music, iTunes (buy), TIDAL and more.
 window.HB_RELEASES = [
   { id: "6821248581", title: "Maharani (feat. Rori Wild)", type: "Single", year: 2026 },
   { id: "6813797510", title: "Seven", type: "Single", year: 2026 },
@@ -46,19 +46,12 @@ window.HB_RELEASES = [
   var list = window.HB_RELEASES || [];
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function card(r) {
-    var apple = "https://music.apple.com/za/album/" + r.id;
     var listen = "https://album.link/i/" + r.id;
     var art = r.cover
-      ? '<img src="assets/img/' + esc(r.cover) + '" alt="' + esc(r.title) + ' cover" loading="lazy">'
+      ? '<img src="assets/img/' + esc(r.cover) + '" alt="" loading="lazy">'
       : '<span class="type-card" aria-hidden="true"><small>Hunter Blue</small>' + esc(r.title) + "</span>";
-    return '<div class="rel">' +
-      '<a class="art" href="' + listen + '" target="_blank" rel="noopener" aria-label="Listen to ' + esc(r.title) + '">' + art + "</a>" +
-      "<b>" + esc(r.title) + "</b><span>" + esc(r.type) + " &middot; " + esc(r.year) + "</span>" +
-      '<div class="rel-links">' +
-      '<a href="' + listen + '" target="_blank" rel="noopener">Listen</a>' +
-      '<a href="' + apple + '" target="_blank" rel="noopener">Apple Music</a>' +
-      '<a href="' + apple + '?app=itunes" target="_blank" rel="noopener">iTunes</a>' +
-      "</div></div>";
+    return '<a class="rel" href="' + listen + '" target="_blank" rel="noopener">' + art +
+      "<b>" + esc(r.title) + "</b><span>" + esc(r.type) + " &middot; " + esc(r.year) + "</span></a>";
   }
   document.querySelectorAll("[data-releases]").forEach(function (el) {
     var n = el.getAttribute("data-releases");
