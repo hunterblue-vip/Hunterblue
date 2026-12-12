@@ -10,6 +10,12 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 - Use **relative links** (`music.html`, `assets/...`), so the site works both on the GitHub preview address and on hunter-blue.com.
 - The folders `about-hunter/`, `news/`, `get-more/`, `music-downloads/`, `visual-stories/`, `stylist/`, `music/` and `video/` are redirects from the old Wix site. Keep them.
 
+## Music and videos (newest first)
+- Every release lives in **one file**: `assets/js/releases.js`. It fills the Music page and the music row on the home page.
+- To add a new release, add **one line at the top** of the list (newest first). Use the number from the end of its Apple Music link as `id`.
+- Each release automatically gets **Listen** (album.link: every platform), **Apple Music** and **iTunes** (buy) buttons.
+- Videos come straight from his YouTube uploads playlist, so new uploads appear first automatically.
+
 ## Brand
 - **For now, black and gold only.** All colours and fonts live in the `:root` block at the top of `assets/css/style.css`. To restyle the whole site, change them there.
 - The Hunter Blue brand book (colours, logos, fonts) is coming. When it arrives, update `:root` and the logo files, not the individual pages.
