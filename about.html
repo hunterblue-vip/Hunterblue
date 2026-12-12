@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Oswald:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=4">
+<link rel="stylesheet" href="assets/css/style.css?v=5">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -36,7 +36,12 @@
   </div>
 </header>
 <main id="main">
-<section>
+<section class="video-hero">
+  <!-- Background video (his story). Stand-in from YouTube until the showreel clips arrive. To use a clip, swap the iframe for:
+       <video autoplay muted loop playsinline><source src="assets/video/CLIP.mp4" type="video/mp4"></video> -->
+  <div class="bg" aria-hidden="true" style="background-image:url('https://i.ytimg.com/vi/fHf8lW7bGIQ/hqdefault.jpg')">
+    <iframe src="https://www.youtube-nocookie.com/embed/fHf8lW7bGIQ?autoplay=1&mute=1&loop=1&playlist=fHf8lW7bGIQ&controls=0&modestbranding=1&playsinline=1&rel=0&disablekb=1" title="" tabindex="-1" allow="autoplay; encrypted-media"></iframe>
+  </div>
   <div class="wrap center"><p class="eyebrow">About</p><h1>Hunter <span class="gold">Blue</span></h1><p class="tagline">Artist &middot; Singer &middot; Songwriter</p></div>
 </section>
 <section class="alt">
@@ -81,6 +86,6 @@
     <p class="legal">&copy; <span data-year>2026</span> Hunter Blue. All rights reserved.</p>
   </div>
 </footer>
-<script src="assets/js/site.js?v=4" defer></script>
+<script src="assets/js/site.js?v=5" defer></script>
 </body>
 </html>
