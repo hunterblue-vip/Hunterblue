@@ -6,8 +6,9 @@
     frames.forEach(function (f) {
       var start = parseFloat(f.getAttribute("data-start")) || 0;
       new YT.Player(f, { events: {
-        onReady: function (e) { e.target.mute(); e.target.playVideo(); },
+        onReady: function (e) { e.target.mute(); try { e.target.unloadModule("captions"); e.target.unloadModule("cc"); } catch (x) {} e.target.playVideo(); },
         onStateChange: function (e) {
+          if (e.data === YT.PlayerState.PLAYING) { try { e.target.unloadModule("captions"); e.target.unloadModule("cc"); } catch (x) {} }
           if (e.data === YT.PlayerState.ENDED) { e.target.seekTo(start, true); e.target.playVideo(); }
         }
       } });
