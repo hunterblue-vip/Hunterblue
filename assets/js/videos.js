@@ -9,8 +9,6 @@ window.HB_VIDEOS = [
   { id: "rRPe1g128qk", title: "Sunnier Days (Behind The Scenes)" },
   { id: "bBwDZT2RXpI", title: "Sunnier Days (Lyric Video)" },
   { id: "fTF9PI1vuKs", title: "Let Me Down Easy (Official Music Video)" },
-  { id: "joPt0Jxm6X4", title: "Full Showreel" },
-  { id: "ZADdXVwh2f4", title: "Sizzle Showreel" },
   { id: "6VsZIlBKky4", title: "Payback (Rehearsals)" },
   { id: "oTl2bOEHpj4", title: "Smoochey (One Take)" },
   { id: "RAsSUD_uxEE", title: "Payback (Official Music Video)" },
