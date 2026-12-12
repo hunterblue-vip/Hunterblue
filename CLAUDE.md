@@ -1,0 +1,32 @@
+# Hunter Blue website: notes for Claude
+
+This is the official website of **Hunter Blue** (Naz): artist, singer, songwriter, based in Cape Town.
+Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain them in plain words, and make sure each one can be undone.
+
+## How the site is built
+- Plain HTML and CSS, hosted on GitHub Pages. There's no build step and no framework.
+- Pages: `index.html` (home), `music.html`, `videos.html`, `odyssey.html`, `about.html`, `contact.html`, `thanks.html` (after a form is sent), `404.html`.
+- The header and footer are **copied into every page**. If you change the menu or the footer, change it on every page.
+- Use **relative links** (`music.html`, `assets/...`), so the site works both on the GitHub preview address and on hunter-blue.com.
+- The folders `about-hunter/`, `news/`, `get-more/`, `music-downloads/`, `visual-stories/`, `stylist/`, `music/` and `video/` are redirects from the old Wix site. Keep them.
+
+## Brand
+- **For now, black and gold only.** All colours and fonts live in the `:root` block at the top of `assets/css/style.css`. To restyle the whole site, change them there.
+- The Hunter Blue brand book (colours, logos, fonts) is coming. When it arrives, update `:root` and the logo files, not the individual pages.
+- Images live in `assets/img/`. The current ones are temporary copies taken from the old site, so swap in the originals when they arrive.
+
+## Content rules
+- Use British spelling.
+- Never make up facts, quotes, reviews, tour dates or venues. If something is missing, leave a clear placeholder.
+- Never put show fees or prices on the site.
+- Don't publish personal email addresses. Bookings go through the forms and the bookings address.
+- Draft notes are shown in `<p class="todo">` boxes. Remove each one when its item is done.
+
+## Still to do before launch
+- [ ] Hero photo on the home page (currently says "Picture to be added")
+- [ ] About page: build it from Naz's EPK and add his video
+- [ ] Odyssey: promo reel, photos, EPK request
+- [ ] Web3Forms access key: replace `WEB3FORMS_ACCESS_KEY` in `contact.html` and `odyssey.html`
+- [ ] Curator.io feed for Instagram and TikTok on the home page
+- [ ] Original images from the Wix export
+- [ ] At launch: add a `CNAME` file containing `www.hunter-blue.com`, set GitHub Pages' custom domain, and update the DNS at GoDaddy. **Keep the email (MX) records exactly as they are.**
