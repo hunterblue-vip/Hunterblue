@@ -204,3 +204,8 @@ textarea { min-height: 150px; resize: vertical; }
 .ody-strip p { margin: .3rem 0 0; color: var(--muted); }
 
 .video-slot { aspect-ratio: 16 / 9; border-radius: var(--radius); border: 2px dashed var(--line); display: grid; place-items: center; color: var(--muted); text-align: center; padding: 1rem; background: #121216; }
+
+/* Home hero v3: just the words Music and Videos beside the photo */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.home-hero .side .label { margin: 0; font-size: clamp(1.8rem, 3.6vw, 3rem); letter-spacing: .2em; }
+@media (min-width: 821px) { .home-hero .stage { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 1fr); } }
