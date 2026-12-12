@@ -7,6 +7,7 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 - Plain HTML and CSS, hosted on GitHub Pages. There's no build step and no framework.
 - Pages: `index.html` (home), `music.html`, `videos.html`, `odyssey.html`, `about.html`, `contact.html`, `thanks.html` (after a form is sent), `404.html`.
 - The header and footer are **copied into every page**. If you change the menu or the footer, change it on every page.
+- After changing a CSS or JS file, bump the `?v=` number on its links in every page so browsers fetch the new copy.
 - Use **relative links** (`music.html`, `assets/...`), so the site works both on the GitHub preview address and on hunter-blue.com.
 - The folders `about-hunter/`, `news/`, `get-more/`, `music-downloads/`, `visual-stories/`, `stylist/`, `music/` and `video/` are redirects from the old Wix site. Keep them.
 
