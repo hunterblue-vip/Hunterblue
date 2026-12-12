@@ -280,3 +280,8 @@ h1, h2, h3 { font-weight: 600; letter-spacing: .06em; }
 .glance { grid-template-columns: repeat(3, 1fr); }
 @media (max-width: 900px) { .glance { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 560px) { .glance { grid-template-columns: 1fr; } }
+/* Home hero as a full-screen video */
+.home-hero.video-hero { min-height: calc(100vh - 70px); padding: 2rem 0; }
+.home-hero.video-hero .stage { width: 100%; }
+.home-hero.video-hero .side .label { text-shadow: 0 2px 20px rgba(0,0,0,.85); }
+@media (max-width: 820px) { .home-hero.video-hero { align-items: end; min-height: 75vh; } .home-hero.video-hero .side { background: rgba(10,10,12,.55); } }
