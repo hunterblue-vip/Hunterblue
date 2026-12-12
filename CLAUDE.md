@@ -32,7 +32,8 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 
 ## Still to do before launch
 - [ ] Hero photo on the home page (currently says "Picture to be added")
-- [ ] About page: build it from Naz's EPK and add his video
+- [x] About page built from Naz's EPK
+- [ ] About page: add his video (the dashed box)
 - [ ] Odyssey: promo reel, photos, EPK request
 - [ ] Web3Forms access key: replace `WEB3FORMS_ACCESS_KEY` in `contact.html` and `odyssey.html`
 - [ ] Curator.io feed for Instagram and TikTok on the home page
