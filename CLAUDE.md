@@ -18,9 +18,10 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 - Videos live in `assets/js/videos.js` (newest first). To add one, paste one line at the top with the code after "v=" in its YouTube link.
 
 ## Brand
-- **For now, black and gold only.** All colours and fonts live in the `:root` block at the top of `assets/css/style.css`. To restyle the whole site, change them there.
-- The Hunter Blue brand book (colours, logos, fonts) is coming. When it arrives, update `:root` and the logo files, not the individual pages.
-- Images live in `assets/img/`. The current ones are temporary copies taken from the old site, so swap in the originals when they arrive.
+- From the Hunter Blue Brand Book: **black, gold and royal indigo**, with pink only as a rare pop. All colours and fonts live in the `:root` block at the top of `assets/css/style.css`. To restyle the whole site, change them there.
+- Fonts: Cinzel (headings), Montserrat (menus, buttons, labels; stands in for Gotham), Libre Baskerville (body). Loaded from Google Fonts in each page's `<head>`.
+- Logo: `assets/img/brand/hb-diamond.png` (the gold Hb diamond). The indigo pattern band is `assets/img/brand/pattern.jpg`.
+- Album covers live in `assets/img/covers/` (taken from the EPK). Other images in `assets/img/` are temporary copies from the old site, so swap in the originals when they arrive.
 
 ## Content rules
 - Use British spelling.
