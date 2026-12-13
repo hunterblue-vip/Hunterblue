@@ -3,7 +3,9 @@
 //   id    = the number at the end of the Apple Music link (music.apple.com/.../album/name/THIS-NUMBER)
 //   type  = "Single", "EP" or "Album"
 //   cover = optional picture in assets/img/ (leave it out and a black-and-gold title card is shown)
-// Tapping a release opens a page with every platform: Spotify, Apple Music, iTunes (buy), TIDAL and more.
+//   link  = optional DistroKid HyperFollow link for this release (e.g. "https://distrokid.com/hyperfollow/hunterblue/seven").
+//           When it's there, tapping the cover opens his own HyperFollow page with every platform.
+//           When it's missing: iPhone/iPad/Mac visitors go to iTunes to buy it; everyone else goes to his Spotify.
 window.HB_RELEASES = [
   { id: "6821248581", title: "Maharani (feat. Rori Wild)", type: "Single", year: 2026, cover: "covers/maharani.jpg" },
   { id: "6813797510", title: "Seven", type: "Single", year: 2026, cover: "covers/seven.jpg" },
@@ -44,9 +46,13 @@ window.HB_RELEASES = [
 // Draws the releases into any element with data-releases="all" or data-releases="10" (newest 10).
 (function () {
   var list = window.HB_RELEASES || [];
+  var SPOTIFY = "https://open.spotify.com/artist/4HIRqw5r5qKl9S33K0KNdI";
+  var APPLE = /iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent);
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function card(r) {
-    var listen = "https://album.link/i/" + r.id;
+    var listen = r.link
+      ? r.link
+      : (APPLE ? "https://music.apple.com/album/" + r.id + "?app=itunes" : SPOTIFY);
     var art = r.cover
       ? '<img src="assets/img/' + esc(r.cover) + '" alt="" loading="lazy">'
       : '<span class="type-card" aria-hidden="true"><small>Hunter Blue</small>' + esc(r.title) + "</span>";
