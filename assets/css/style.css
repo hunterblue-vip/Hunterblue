@@ -378,3 +378,13 @@ section[id] { scroll-margin-top: 90px; }
 #curator-feed-default-feed-layout [role="feed"] article { flex: 0 0 clamp(200px, 26vw, 280px) !important; }
 #curator-feed-default-feed-layout article img[alt^="Image posted"] { aspect-ratio: 1 !important; height: auto !important; object-fit: cover !important; }
 #curator-feed-default-feed-layout article img[alt^="Image posted"] { max-height: clamp(200px, 26vw, 280px) !important; }
+/* Home polish (13 Dec): TikTok gap, Odyssey strip, taller video tiles */
+#curator-feed-default-feed-layout div:has([role="feed"]),
+#curator-feed-default-feed-layout [role="feed"] { height: auto !important; min-height: 0 !important; max-height: none !important; }
+#curator-feed-default-feed-layout .crt-logo { margin-top: .6rem !important; }
+.ody-strip { padding: clamp(3.5rem, 8vw, 6rem) 0; }
+.ody-strip p.eyebrow { margin: 0 0 .8rem; color: var(--teal); }
+.ody-strip h2 { font-size: clamp(2rem, 4.4vw, 3rem); }
+.flow.vids > * { flex-basis: clamp(200px, 26vw, 280px); }
+.flow.vids .vid .thumb { aspect-ratio: 1; }
+.flow.vids .vid .thumb img { position: absolute; left: 0; top: -16.7%; width: 100%; height: 133.4%; object-fit: cover; }
