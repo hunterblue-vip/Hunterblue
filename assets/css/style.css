@@ -368,3 +368,8 @@ section[id] { scroll-margin-top: 90px; }
 .feed-more { margin: 1rem 0 0; text-align: center; font-family: var(--sub); font-size: .8rem; letter-spacing: .18em; text-transform: uppercase; }
 .feed-more a { color: var(--gold-2); text-decoration: none; }
 .feed-more span { color: var(--muted); margin: 0 .5rem; }
+.feed-clip { overflow: hidden; max-width: 100%; }
+#curator-feed-default-feed-layout, #curator-feed-default-feed-layout > * { max-width: 100% !important; min-width: 0 !important; }
+#curator-feed-default-feed-layout [role="feed"] { max-width: 100% !important; }
+#curator-feed-default-feed-layout article div { background-color: transparent !important; }
+#curator-feed-default-feed-layout article { background: #0a0a0c !important; }
