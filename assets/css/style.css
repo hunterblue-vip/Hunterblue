@@ -358,12 +358,13 @@ section[id] { scroll-margin-top: 90px; }
 #curator-feed-default-feed-layout .crt-post-c { background: #110e22 !important; color: var(--muted) !important; border-color: rgba(227,198,86,.25) !important; border-radius: 14px; overflow: hidden; }
 #curator-feed-default-feed-layout a { color: var(--gold-2) !important; }
 #curator-feed-default-feed-layout svg { fill: var(--gold-2) !important; color: var(--gold-2) !important; }
-/* Keep the feed to one compact row of tiles */
-.feed-clip { max-height: 440px; overflow: hidden; position: relative; border-radius: 14px; }
-.feed-clip::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 70px; background: linear-gradient(to bottom, transparent, var(--bg-2)); pointer-events: none; }
+/* TikTok feed as one sideways-scrolling row (like Music and Videos) */
+.feed-clip { position: relative; }
 .feed-clip button { display: none !important; }
-#curator-feed-default-feed-layout article img[alt^="Image posted"] { max-height: 400px; width: 100%; object-fit: cover; }
+#curator-feed-default-feed-layout [role="feed"] { display: flex !important; flex-wrap: nowrap !important; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 10px; height: auto !important; width: auto !important; }
+#curator-feed-default-feed-layout [role="feed"] > * { display: contents !important; }
+#curator-feed-default-feed-layout [role="feed"] article { flex: 0 0 clamp(170px, 22vw, 230px) !important; width: auto !important; max-width: none !important; position: static !important; transform: none !important; margin: 0 !important; scroll-snap-align: start; }
+#curator-feed-default-feed-layout article img[alt^="Image posted"] { aspect-ratio: 9 / 16; height: auto; max-height: none; width: 100%; object-fit: cover; }
 .feed-more { margin: 1rem 0 0; text-align: center; font-family: var(--sub); font-size: .8rem; letter-spacing: .18em; text-transform: uppercase; }
 .feed-more a { color: var(--gold-2); text-decoration: none; }
 .feed-more span { color: var(--muted); margin: 0 .5rem; }
-@media (max-width: 720px) { .feed-clip { max-height: 380px; } }
