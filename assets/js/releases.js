@@ -6,9 +6,9 @@
 // Tapping a release opens a page with every platform: Spotify, Apple Music, iTunes (buy), TIDAL and more.
 window.HB_RELEASES = [
   { id: "6821248581", title: "Maharani (feat. Rori Wild)", type: "Single", year: 2026, cover: "covers/maharani.jpg" },
-  { id: "6813797510", title: "Seven", type: "Single", year: 2026 },
+  { id: "6813797510", title: "Seven", type: "Single", year: 2026, cover: "covers/seven.jpg" },
   { id: "6808421866", title: "Never Gonna (Blush Mix)", type: "Single", year: 2026, cover: "covers/never-gonna.jpg" },
-  { id: "6803092248", title: "See My Shoes", type: "Single", year: 2026 },
+  { id: "6803092248", title: "See My Shoes", type: "Single", year: 2026, cover: "covers/see-my-shoes.jpg" },
   { id: "6792140744", title: "Emotional", type: "Single", year: 2026, cover: "covers/emotional.jpg" },
   { id: "6787589024", title: "TOY TOP", type: "Single", year: 2026, cover: "covers/toy-top.jpg" },
   { id: "6777444462", title: "DIVA", type: "Single", year: 2026, cover: "covers/diva.jpg" },
