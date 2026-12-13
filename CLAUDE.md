@@ -37,7 +37,7 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 - [x] About page video: Full Showreel (swap for his "cute video" if wanted)
 - [ ] Odyssey: promo reel, photos, EPK request
 - [ ] Confirm the "Email the team" inbox (management@hunter-blue.com, on Home and Contact) works, or swap the address
-- [ ] Web3Forms access key: replace `WEB3FORMS_ACCESS_KEY` in `odyssey.html` (Contact is just an "Email the team" button)
+- [x] Odyssey booking form now opens a pre-filled email (no Web3Forms needed)
 - [ ] Curator.io feed for Instagram and TikTok on the home page
 - [ ] Original images from the Wix export
 - [ ] At launch: add a `CNAME` file containing `www.hunter-blue.com`, set GitHub Pages' custom domain, and update the DNS at GoDaddy. **Keep the email (MX) records exactly as they are.**

@@ -56,3 +56,24 @@ document.querySelectorAll("[data-flow]").forEach(function (wrap) {
   [150, 600, 1500].forEach(function (t) { setTimeout(function () { if (!stop) go(); }, t); });
   window.addEventListener("load", function () { if (!stop) go(); });
 })();
+
+// Booking form that opens a pre-filled email (no form service needed).
+// Add data-mailto-form and data-to="address" to a <form>; each field's name becomes a line.
+document.querySelectorAll("form[data-mailto-form]").forEach(function (form) {
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (!form.reportValidity()) return;
+    var to = form.getAttribute("data-to");
+    var get = function (n) { var el = form.elements[n]; return el ? el.value.trim() : ""; };
+    var where = [get("Venue"), get("City")].filter(Boolean).join(", ");
+    var subject = "Odyssey booking" + (where ? ": " + where : "");
+    var lines = ["Hi Hunter Blue team,", "", "I'd love to book Odyssey. Here are my details:", ""];
+    Array.prototype.forEach.call(form.elements, function (el) {
+      if (!el.name || el.name === "Message") return;
+      if (el.value.trim()) lines.push(el.name + ": " + el.value.trim());
+    });
+    if (get("Message")) lines.push("", get("Message"));
+    lines.push("", "(Sent from the Odyssey page on hunter-blue.com)");
+    location.href = "mailto:" + to + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n"));
+  });
+});
