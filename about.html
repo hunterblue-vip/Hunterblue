@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=23">
+<link rel="stylesheet" href="assets/css/style.css?v=24">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -34,7 +34,7 @@
         <li><a href="videos.html">Videos</a></li>
         <li><a href="odyssey.html" class="nav-odyssey">Odyssey</a></li>
         <li><a href="about.html" aria-current="page">About</a></li>
-        <li><a href="index.html#contact">Contact</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
   </div>
@@ -126,14 +126,8 @@
     <div class="btns" style="justify-content:center"><a class="btn solid" href="odyssey.html">Discover Odyssey</a></div>
   </div>
 </section>
-<section id="contact">
-  <div class="wrap grid two" style="align-items:center">
-    <div><p class="eyebrow">Contact</p><h2>Let&rsquo;s work together, gorgeous</h2><hr class="rule"><p class="lead">Bookings, press or a fabulous idea? Drop us a line &#x2728;</p></div>
-    <div class="btns" style="margin:0"><a class="btn solid" href="mailto:management@hunter-blue.com">Email the team</a></div>
-  </div>
-</section>
 </main>
-<footer class="site-footer">
+<footer class="site-footer" id="contact">
   <div class="wrap">
     <div>
       <a class="brand" href="index.html"><img src="assets/img/brand/hb-diamond.png" alt="" width="40" height="40">HUNTER BLUE</a>
@@ -152,9 +146,10 @@
     <div>
       <h3>Work with Hunter</h3>
       <div class="follow-row">
-        <ul>
-          <li><a href="index.html#contact">Contact</a></li>
-        </ul>
+        <div class="foot-contact">
+          <p>Bookings, press or a fabulous idea? Drop us a line &#x2728;</p>
+          <a class="btn solid quiet-solid" href="mailto:management@hunter-blue.com">Email the team</a>
+        </div>
         <video class="sig-foot" autoplay muted loop playsinline preload="metadata" poster="assets/video/signature-poster.jpg" aria-label="Hunter Blue signature"><source src="assets/video/signature-sm.mp4" type="video/mp4"></video>
       </div>
     </div>

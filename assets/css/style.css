@@ -330,3 +330,8 @@ h1, h2, h3 { font-weight: 600; letter-spacing: .06em; }
 /* Anchor jumps (e.g. Contact in the menu) clear the sticky header */
 section[id] { scroll-margin-top: 90px; }
 .follow-row { align-items: flex-start; }
+/* Footer contact (the one contact block on every page) */
+.foot-contact p { margin: 0 0 .9rem; }
+.site-footer a.btn.quiet-solid { color: #0a0a0c; padding: .6rem 1.2rem; font-size: .78rem; }
+.site-footer a.btn.quiet-solid { white-space: nowrap; }
+@media (min-width: 900px) { .site-footer .wrap { grid-template-columns: 1fr 1fr 1.5fr; } }
