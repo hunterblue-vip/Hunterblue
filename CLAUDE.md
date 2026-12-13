@@ -38,6 +38,6 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 - [ ] Odyssey: promo reel, photos, EPK request
 - [x] Email inbox: every "Email the team" button and the Odyssey booking email go to **hunterblueteam@gmail.com** (Sheena, 13 Dec). To change it, find and replace that address in `index.html`, `music.html`, `videos.html`, `about.html` and `odyssey.html`.
 - [x] Odyssey booking form now opens a pre-filled email (no Web3Forms needed)
-- [ ] Curator.io feed for Instagram and TikTok on the home page
+- [x] Curator.io feed on the home page (TikTok live; add Instagram as a source in the Curator dashboard, no code change)
 - [ ] Original images from the Wix export
 - [ ] At launch: add a `CNAME` file containing `www.hunter-blue.com`, set GitHub Pages' custom domain, and update the DNS at GoDaddy. **Keep the email (MX) records exactly as they are.**

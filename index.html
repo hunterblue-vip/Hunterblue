@@ -52,16 +52,21 @@
   </div>
 </section>
 
-<section class="alt" data-flow>
+<section class="alt social-feed">
   <div class="wrap">
     <div class="flow-head">
       <div><p class="eyebrow">Fresh from the feed</p><h2>Instagram &amp; TikTok</h2></div>
-      <div class="flow-ctrl"><button data-prev aria-label="Previous">&larr;</button><button data-next aria-label="Next">&rarr;</button><a class="btn" href="https://www.instagram.com/hunter_blue_official/">Follow</a></div>
+      <div class="flow-ctrl"><a class="btn" href="https://www.instagram.com/hunter_blue_official/" target="_blank" rel="noopener">Follow</a></div>
     </div>
-    <div class="flow" data-feed="social">
-      <div class="reel">Latest reel</div><div class="reel">Latest TikTok</div><div class="reel">Reel</div><div class="reel">Reel</div><div class="reel">TikTok</div><div class="reel">Reel</div>
-    </div>
-    <p class="todo">Draft note: the Curator.io feed replaces these boxes once Naz's Instagram (Creator account) and TikTok are connected.</p>
+    <!-- Curator.io feed (TikTok now; Instagram gets added in the Curator dashboard, no code change needed) -->
+    <div id="curator-feed-default-feed-layout"><a href="https://curator.io" target="_blank" class="crt-logo crt-tag">Powered by Curator.io</a></div>
+    <script>
+    (function(){
+    var i,e,d=document,s="script";i=d.createElement("script");i.async=1;i.charset="UTF-8";
+    i.src="https://cdn.curator.io/published/eec0d7d1-048d-468e-973c-c98271e134ca.js";
+    e=d.getElementsByTagName(s)[0];e.parentNode.insertBefore(i, e);
+    })();
+    </script>
   </div>
 </section>
 
