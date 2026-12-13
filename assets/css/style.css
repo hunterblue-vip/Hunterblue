@@ -298,7 +298,7 @@ h1, h2, h3 { font-weight: 600; letter-spacing: .06em; }
 .hero-logo { width: clamp(110px, 14vw, 180px); height: auto; margin: 0 auto 1.2rem; filter: drop-shadow(0 6px 24px rgba(0,0,0,.7)); }
 
 /* ===== Animated signature (pink pop from the brand book) ===== */
-.sig-frame { display: block; width: min(100%, 300px); aspect-ratio: 1; object-fit: cover; margin: 1.8rem 0 0; border-radius: 18px; border: 2px solid var(--gold); box-shadow: 0 0 0 6px rgba(227,198,86,.12), 0 20px 50px rgba(0,0,0,.5); background: #f4c9e3; }
+.sig-frame { display: block; width: min(100%, 300px); aspect-ratio: 1; object-fit: cover; margin: 1.8rem 0 0; border-radius: 18px; border: 2px solid var(--gold); box-shadow: 0 0 0 6px rgba(227,198,86,.12), 0 20px 50px rgba(0,0,0,.5); background: #faf6ee; }
 .sig-contact { margin: 1.8rem 0 0; }
 .sig-contact .sig-frame { margin: 0; width: min(100%, 260px); }
 .sig-contact figcaption { margin-top: .7rem; font-family: var(--sub); font-size: .8rem; letter-spacing: .25em; text-transform: uppercase; color: var(--gold-2); }
