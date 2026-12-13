@@ -412,3 +412,7 @@ section[id] { scroll-margin-top: 90px; }
   .ody-grid .ph.soon img { width: 30px; height: 30px; }
   .ody-grid .ph.soon small { font-size: .64rem; letter-spacing: .22em; }
 }
+/* Odyssey "The show": more breathing room */
+.ody-show > p:not(.eyebrow) { margin: 0 0 1.3rem; line-height: 1.9; }
+.ody-show .rule { margin-bottom: 1.8rem; }
+@media (min-width: 700px) { .ody-show { padding-block: 1rem; } .ody-show h2 { margin-bottom: .9rem; } }
