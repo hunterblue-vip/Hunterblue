@@ -341,3 +341,4 @@ section[id] { scroll-margin-top: 90px; }
 .contact-row h2 { margin-top: 0; }
 .contact-row .sig-frame { margin: 0; width: clamp(110px, 22vw, 220px); }
 @media (min-width: 900px) { .site-footer .wrap { grid-template-columns: 1fr 1fr; } }
+.sig-frame.sig-centre { margin: 2.5rem auto 0; width: clamp(120px, 30vw, 200px); }
