@@ -28,7 +28,7 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 - Use British spelling.
 - Never make up facts, quotes, reviews, tour dates or venues. If something is missing, leave a clear placeholder.
 - Never put show fees or prices on the site.
-- Don't publish personal email addresses. Bookings go through the forms and the bookings address.
+- Don't publish personal email addresses. The one public address is the team inbox, hunterblueteam@gmail.com.
 - Draft notes are shown in `<p class="todo">` boxes. Remove each one when its item is done.
 
 ## Still to do before launch
@@ -36,7 +36,7 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 - [x] About page built from Naz's EPK
 - [x] About page video: Full Showreel (swap for his "cute video" if wanted)
 - [ ] Odyssey: promo reel, photos, EPK request
-- [ ] Confirm the "Email the team" inbox (management@hunter-blue.com, on Home and Contact) works, or swap the address
+- [x] Email inbox: every "Email the team" button and the Odyssey booking email go to **hunterblueteam@gmail.com** (Sheena, 13 Dec). To change it, find and replace that address in `index.html`, `music.html`, `videos.html`, `about.html` and `odyssey.html`.
 - [x] Odyssey booking form now opens a pre-filled email (no Web3Forms needed)
 - [ ] Curator.io feed for Instagram and TikTok on the home page
 - [ ] Original images from the Wix export
