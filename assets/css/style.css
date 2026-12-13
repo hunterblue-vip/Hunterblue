@@ -373,3 +373,8 @@ section[id] { scroll-margin-top: 90px; }
 #curator-feed-default-feed-layout [role="feed"] { max-width: 100% !important; }
 #curator-feed-default-feed-layout article div { background-color: transparent !important; }
 #curator-feed-default-feed-layout article { background: #0a0a0c !important; }
+/* TikTok tiles: same size and square shape as the Music covers */
+#curator-feed-default-feed-layout [role="feed"] { gap: 1.2rem !important; }
+#curator-feed-default-feed-layout [role="feed"] article { flex: 0 0 clamp(200px, 26vw, 280px) !important; }
+#curator-feed-default-feed-layout article img[alt^="Image posted"] { aspect-ratio: 1 !important; height: auto !important; object-fit: cover !important; }
+#curator-feed-default-feed-layout article img[alt^="Image posted"] { max-height: clamp(200px, 26vw, 280px) !important; }
