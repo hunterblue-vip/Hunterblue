@@ -35,6 +35,7 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 - [x] About page built from Naz's EPK
 - [x] About page video: Full Showreel (swap for his "cute video" if wanted)
 - [ ] Odyssey: promo reel, photos, EPK request
+- [ ] Confirm management@hunter-blue.com is a working inbox Naz checks (Contact page and the Home "Email the team" button use it)
 - [ ] Web3Forms access key: replace `WEB3FORMS_ACCESS_KEY` in `contact.html` and `odyssey.html`
 - [ ] Curator.io feed for Instagram and TikTok on the home page
 - [ ] Original images from the Wix export
