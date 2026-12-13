@@ -347,3 +347,14 @@ section[id] { scroll-margin-top: 90px; }
 .ph.soon img { width: 44px; height: 44px; opacity: .9; }
 .ph.soon b { font-family: var(--display); font-weight: 400; font-size: clamp(1.3rem, 3vw, 1.8rem); letter-spacing: .14em; text-transform: uppercase; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .ph.soon small { font-family: var(--sub); font-size: .72rem; letter-spacing: .3em; text-transform: uppercase; color: var(--muted); }
+/* Curator social feed: image-led tiles in our colours; long captions hidden */
+#curator-feed-default-feed-layout article p,
+#curator-feed-default-feed-layout article a[href*="/music/"],
+#curator-feed-default-feed-layout article a[href$="tiktok.com/@hunter_blue_official"],
+#curator-feed-default-feed-layout .crt-post-text,
+#curator-feed-default-feed-layout .crt-post-header { display: none !important; }
+#curator-feed-default-feed-layout article,
+#curator-feed-default-feed-layout article > div,
+#curator-feed-default-feed-layout .crt-post-c { background: #110e22 !important; color: var(--muted) !important; border-color: rgba(227,198,86,.25) !important; border-radius: 14px; overflow: hidden; }
+#curator-feed-default-feed-layout a { color: var(--gold-2) !important; }
+#curator-feed-default-feed-layout svg { fill: var(--gold-2) !important; color: var(--gold-2) !important; }
