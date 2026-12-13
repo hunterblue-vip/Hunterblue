@@ -388,3 +388,13 @@ section[id] { scroll-margin-top: 90px; }
 .flow.vids > * { flex-basis: clamp(200px, 26vw, 280px); }
 .flow.vids .vid .thumb { aspect-ratio: 1; }
 .flow.vids .vid .thumb img { position: absolute; left: 0; top: -16.7%; width: 100%; height: 133.4%; object-fit: cover; }
+/* Odyssey on phones: reel placeholder fits its 16:9 frame; two backstage tiles side by side */
+.video .ph.soon { min-height: 0; height: 100%; aspect-ratio: auto; }
+@media (max-width: 600px) {
+  .grid.three.backstage { grid-template-columns: 1fr 1fr; gap: .8rem; }
+  .backstage > :nth-child(3) { display: none; }
+  .backstage .ph.soon { min-height: 0; gap: .5rem; }
+  .backstage .ph.soon b { font-size: 1rem; }
+  .backstage .ph.soon img { width: 34px; height: 34px; }
+}
+@media (min-width: 601px) { .grid.three.backstage { grid-template-columns: repeat(3, 1fr); } }
