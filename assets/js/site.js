@@ -38,3 +38,21 @@ document.querySelectorAll("[data-flow]").forEach(function (wrap) {
     if (e.key === "ArrowLeft") { e.preventDefault(); step(-1); }
   });
 });
+
+// Arriving at a #section from another page (e.g. Contact): pages fill in music,
+// videos and images after loading, which can push the section down. Re-scroll
+// to it once things settle, so it lands in the right place (Safari especially).
+(function () {
+  var id = location.hash && location.hash.slice(1);
+  if (!id) return;
+  function go() {
+    var el = document.getElementById(id);
+    if (el) el.scrollIntoView({ block: "start" });
+  }
+  var stop = false;
+  ["wheel", "touchstart", "keydown"].forEach(function (ev) {
+    window.addEventListener(ev, function () { stop = true; }, { once: true, passive: true });
+  });
+  [150, 600, 1500].forEach(function (t) { setTimeout(function () { if (!stop) go(); }, t); });
+  window.addEventListener("load", function () { if (!stop) go(); });
+})();
