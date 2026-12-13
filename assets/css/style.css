@@ -335,3 +335,9 @@ section[id] { scroll-margin-top: 90px; }
 .site-footer a.btn.quiet-solid { color: #0a0a0c; padding: .6rem 1.2rem; font-size: .78rem; }
 .site-footer a.btn.quiet-solid { white-space: nowrap; }
 @media (min-width: 900px) { .site-footer .wrap { grid-template-columns: 1fr 1fr 1.5fr; } }
+/* Contact band above the footer (Home, About, Music, Videos) */
+.contact-band { background: var(--bg-2); }
+.contact-row { display: grid; grid-template-columns: 1fr auto; gap: clamp(1.2rem, 4vw, 3rem); align-items: center; }
+.contact-row h2 { margin-top: 0; }
+.contact-row .sig-frame { margin: 0; width: clamp(110px, 22vw, 220px); }
+@media (min-width: 900px) { .site-footer .wrap { grid-template-columns: 1fr 1fr; } }

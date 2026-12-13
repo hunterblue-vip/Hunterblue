@@ -7,6 +7,13 @@
       var open = nav.classList.toggle("open");
       btn.setAttribute("aria-expanded", open ? "true" : "false");
     });
+    // Close the menu when any menu link is tapped (e.g. Contact on the same page)
+    nav.querySelectorAll("a").forEach(function (a) {
+      a.addEventListener("click", function () {
+        nav.classList.remove("open");
+        btn.setAttribute("aria-expanded", "false");
+      });
+    });
   }
   var y = document.querySelector("[data-year]");
   if (y) y.textContent = new Date().getFullYear();

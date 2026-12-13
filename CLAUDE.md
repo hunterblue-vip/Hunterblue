@@ -9,7 +9,7 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 - The header and footer are **copied into every page**. If you change the menu or the footer, change it on every page.
 - After changing a CSS or JS file, bump the `?v=` number on its links in every page so browsers fetch the new copy.
 - Use **relative links** (`music.html`, `assets/...`), so the site works both on the GitHub preview address and on hunter-blue.com.
-- Contact: there is ONE contact block, in the footer of every page ("Work with Hunter": the line, the Email the team button and the signature video). The menu Contact tab jumps to it (`#contact`). To change the copy or the email address, change it in every page's footer.
+- Contact: Home, About, Music and Videos each end with the same **contact section** (`<section id="contact">`: "Work with Hunter", the line, the Email the team button and the signature video), just above the footer. The menu Contact tab goes to Home's (`index.html#contact`). To change the copy or the email address, change it on all four pages.
 - The folders `about-hunter/`, `news/`, `get-more/`, `music-downloads/`, `visual-stories/`, `stylist/`, `music/` and `video/` are redirects from the old Wix site. Keep them.
 
 ## Music and videos (newest first)
