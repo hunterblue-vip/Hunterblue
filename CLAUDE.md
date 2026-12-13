@@ -5,10 +5,11 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 
 ## How the site is built
 - Plain HTML and CSS, hosted on GitHub Pages. There's no build step and no framework.
-- Pages: `index.html` (home), `music.html`, `videos.html`, `odyssey.html`, `about.html`, `contact.html`, `thanks.html` (after a form is sent), `404.html`.
+- Pages: `index.html` (home), `music.html`, `videos.html`, `odyssey.html`, `about.html`, `thanks.html` (after a form is sent), `404.html`.
 - The header and footer are **copied into every page**. If you change the menu or the footer, change it on every page.
 - After changing a CSS or JS file, bump the `?v=` number on its links in every page so browsers fetch the new copy.
 - Use **relative links** (`music.html`, `assets/...`), so the site works both on the GitHub preview address and on hunter-blue.com.
+- Contact lives in the **Contact section at the bottom of the home page** (`index.html#contact`). The menu Contact tab jumps there; `contact.html` just redirects to it.
 - The folders `about-hunter/`, `news/`, `get-more/`, `music-downloads/`, `visual-stories/`, `stylist/`, `music/` and `video/` are redirects from the old Wix site. Keep them.
 
 ## Music and videos (newest first)
@@ -35,8 +36,8 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 - [x] About page built from Naz's EPK
 - [x] About page video: Full Showreel (swap for his "cute video" if wanted)
 - [ ] Odyssey: promo reel, photos, EPK request
-- [ ] Confirm management@hunter-blue.com is a working inbox Naz checks (Contact page and the Home "Email the team" button use it)
-- [ ] Web3Forms access key: replace `WEB3FORMS_ACCESS_KEY` in `contact.html` and `odyssey.html`
+- [ ] Confirm the "Email the team" inbox (management@hunter-blue.com, on Home and Contact) works, or swap the address
+- [ ] Web3Forms access key: replace `WEB3FORMS_ACCESS_KEY` in `odyssey.html` (Contact is just an "Email the team" button)
 - [ ] Curator.io feed for Instagram and TikTok on the home page
 - [ ] Original images from the Wix export
 - [ ] At launch: add a `CNAME` file containing `www.hunter-blue.com`, set GitHub Pages' custom domain, and update the DNS at GoDaddy. **Keep the email (MX) records exactly as they are.**

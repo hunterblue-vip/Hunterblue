@@ -326,3 +326,6 @@ h1, h2, h3 { font-weight: 600; letter-spacing: .06em; }
 /* Spotify player: dark theme in a gold frame with an indigo glow */
 .spotify-frame { padding: 6px; border-radius: 18px; background: var(--grad); box-shadow: 0 0 0 1px rgba(227,198,86,.25), 0 25px 60px rgba(76,29,188,.45); }
 .spotify-frame iframe { background: #121212; }
+
+/* Anchor jumps (e.g. Contact in the menu) clear the sticky header */
+section[id] { scroll-margin-top: 90px; }
