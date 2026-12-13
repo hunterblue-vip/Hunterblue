@@ -292,3 +292,6 @@ h1, h2, h3 { font-weight: 600; letter-spacing: .06em; }
 .hero-quote .sm { font-size: clamp(1rem, 2vw, 1.6rem); font-weight: 400; }
 .hero-quote .md { font-family: "Cormorant Unicase", var(--display); font-size: clamp(1.2rem, 2.4vw, 1.9rem); }
 .hero-quote .lg { font-family: "Cormorant Unicase", var(--display); font-size: clamp(2rem, 4.6vw, 3.6rem); font-weight: 500; }
+/* Header videos stay hidden until they're actually playing (no thumbnail flash) */
+.video-hero .bg iframe { opacity: 0; transition: opacity .8s ease; }
+.video-hero .bg iframe.on { opacity: 1; }

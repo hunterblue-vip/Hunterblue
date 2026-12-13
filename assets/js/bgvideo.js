@@ -8,7 +8,7 @@
       new YT.Player(f, { events: {
         onReady: function (e) { e.target.mute(); try { e.target.unloadModule("captions"); e.target.unloadModule("cc"); } catch (x) {} e.target.playVideo(); },
         onStateChange: function (e) {
-          if (e.data === YT.PlayerState.PLAYING) { try { e.target.unloadModule("captions"); e.target.unloadModule("cc"); } catch (x) {} }
+          if (e.data === YT.PlayerState.PLAYING) { var fr = e.target.getIframe(); setTimeout(function () { fr.classList.add("on"); }, 250); try { e.target.unloadModule("captions"); e.target.unloadModule("cc"); } catch (x) {} }
           if (e.data === YT.PlayerState.ENDED) { e.target.seekTo(start, true); e.target.playVideo(); }
         }
       } });
