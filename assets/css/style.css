@@ -398,3 +398,6 @@ section[id] { scroll-margin-top: 90px; }
   .backstage .ph.soon img { width: 34px; height: 34px; }
 }
 @media (min-width: 601px) { .grid.three.backstage { grid-template-columns: repeat(3, 1fr); } }
+/* TikTok feed: hide Curator's empty "load more" area so the gap under the tiles closes */
+#curator-feed-default-feed-layout div:not([role="feed"]):not([role="feed"] div):not(:has([role="feed"])):not(:has(.crt-logo)) { display: none !important; }
+#curator-feed-default-feed-layout div:has([role="feed"]) { padding-bottom: 0 !important; margin-bottom: 0 !important; }
