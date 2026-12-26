@@ -31,7 +31,7 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 
 ## Film & TV page (draft)
 - `film-tv.html` is for people who license music for films, TV and adverts. It's in the menu (Sheena, 26 Dec) but hidden from Google (`noindex`) until Naz approves it. Keep its words plain (no film jargon) (Sheena, 26 Dec).
-- Its songs live in `assets/js/film-songs.js`, one block per song. Fill in `best` (e.g. "1:12") and the play button starts there. Its styles are in `assets/css/film-tv.css`. `assets/js/song-rows.js` draws the songs on this page, so there is nothing to edit in it.
+- Its songs live in `assets/js/film-songs.js`, one block per song. Fill in `best` (e.g. "1:12") and the play button starts there. Its styles are in `assets/css/film-tv.css`. `assets/js/song-rows.js` draws the songs on this page, so there is nothing to edit in it. It also makes each song's "License this song" email link from its title.
 - Only say a song has an instrumental or clean version once Naz confirms it.
 
 ## Brand
@@ -57,7 +57,7 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 - [x] About page built from Naz's EPK
 - [x] About page video: Full Showreel (swap for his "cute video" if wanted)
 - [ ] Odyssey: promo reel, real show photos, the Odyssey album, EPK request
-- [x] Email inbox: every "Email the team" button and the Odyssey booking email go to **hunterblueteam@gmail.com** (Sheena, 13 Dec). To change it, find and replace that address in `index.html`, `music.html`, `videos.html`, `about.html` and `odyssey.html`.
+- [x] Email inbox: every "Email the team" button and the Odyssey booking email go to **hunterblueteam@gmail.com** (Sheena, 13 Dec). To change it, find and replace that address in `index.html`, `music.html`, `videos.html`, `about.html`, `film-tv.html`, `art.html`, `odyssey.html` and `assets/js/song-rows.js`.
 - [x] Odyssey booking form now opens a pre-filled email (no Web3Forms needed)
 - [x] Curator.io feed on the home page (TikTok live; add Instagram as a source in the Curator dashboard, no code change)
 - [ ] Art page: Naz's own picture choice, approved titles and descriptions, photographer credits, and each photographer's OK to exhibit and sell the pictures

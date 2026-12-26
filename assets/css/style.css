@@ -454,3 +454,8 @@ section.page-top { padding-top: clamp(2rem, 4vw, 3rem); align-items: start; }
 @media (max-width: 480px) { .page-top h1:not(.eyebrow) { font-size: min(1.9rem, 8.1vw); letter-spacing: .04em; } }
 @media (max-width: 600px) { .eyebrow, .page-top .eyebrow { letter-spacing: .12em; } }
 @media (max-width: 380px) { .page-top .eyebrow { letter-spacing: .08em; font-size: .82rem; } }
+
+/* Small, quiet email link on each song (Film & TV) and each picture (Art) */
+.ask-link { display: inline-flex; align-items: center; min-height: 44px; font-family: var(--sub); font-size: var(--fs-title); font-weight: 500; color: var(--gold); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .35em; }
+.ask-link:hover { color: var(--gold); text-decoration-thickness: 2px; }
+.ask-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
