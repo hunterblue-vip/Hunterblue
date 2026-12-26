@@ -4,6 +4,11 @@
 (function () {
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function secs(t) { return String(t || "").split(":").reduce(function (a, b) { return a * 60 + (parseInt(b, 10) || 0); }, 0); }
+  // "License this song" opens an email to the team with the song's name filled in.
+  function licenseMail(title) {
+    var body = "Hi Hunter Blue team,\r\n\r\nI'd like to license \"" + title + "\".\r\n\r\nMy project: \r\nHow I'd like to use the song: \r\nWhen I need it: \r\n\r\nThank you!";
+    return "mailto:hunterblueteam@gmail.com?subject=" + encodeURIComponent("License a song: " + title) + "&body=" + encodeURIComponent(body);
+  }
   var el = document.querySelector("[data-songs]");
   if (!el) return;
   el.innerHTML = (window[el.getAttribute("data-songs")] || []).map(function (s) {
@@ -18,6 +23,7 @@
       (s.scene ? '<p class="scene"><b>Picture it:</b> ' + esc(s.scene) + "</p>" : "") +
       (s.mood ? '<p class="mood"><b>Mood:</b> ' + esc(s.mood) + "</p>" : "") +
       (s.best ? '<p class="mood"><b>Best moment:</b> ' + esc(s.best) + "</p>" : "") +
+      '<a class="ask-link" href="' + esc(licenseMail(s.title)) + '" aria-label="License this song: ' + esc(s.title) + '">License this song</a>' +
       "</div></div></li>";
   }).join("");
 })();
