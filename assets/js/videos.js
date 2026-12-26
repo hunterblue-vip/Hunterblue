@@ -63,7 +63,7 @@ window.HB_VIDEOS = [
     box.setAttribute("aria-label", "Video player");
     box.innerHTML = '<button class="lb-close" aria-label="Close video">&times;</button>' +
       '<div class="lb-frame"><iframe src="https://www.youtube-nocookie.com/embed/' + a.getAttribute("data-yt") +
-      '?autoplay=1&rel=0" title="Video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>';
+      '?autoplay=1&rel=0' + (parseInt(a.getAttribute("data-yt-start"), 10) ? "&start=" + parseInt(a.getAttribute("data-yt-start"), 10) : "") + '" title="Video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>';
     box.addEventListener("click", function (ev) { if (ev.target === box || ev.target.classList.contains("lb-close")) close(); });
     document.body.appendChild(box);
     document.body.style.overflow = "hidden";
