@@ -1,0 +1,41 @@
+/* Film & TV page only. Colours and fonts come from the :root block in style.css. */
+:root { --script: "Courier Prime", "Courier New", Courier, monospace; } /* screenplay scene headings */
+
+/* Opening shot: widescreen, title in the dark half of the frame */
+.film-hero { position: relative; isolation: isolate; overflow: hidden; padding: 0; background: #000; min-height: min(78vh, 720px); display: grid; align-items: center; }
+.film-hero > img { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; object-fit: cover; object-position: 70% 30%; }
+.film-hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(0,0,0,.75), transparent 60%), linear-gradient(transparent 75%, var(--bg)); }
+.film-hero .copy { max-width: min(34rem, 52%); padding: 4rem 0; }
+.film-hero h1 { font-size: clamp(2.3rem, 5vw, 4rem); text-wrap: balance; }
+.film-hero .lead { color: var(--ink); }
+
+.film-note { padding: 1.2rem 0 0; }
+.film-note .todo { margin: 0; }
+
+/* One song = one full-width scene, lit by its own cover */
+.reel-songs { list-style: none; margin: 0; padding: 1.5rem 0 0; }
+.reel-song { position: relative; isolation: isolate; overflow: hidden; border-bottom: 1px solid var(--line); padding: clamp(2.2rem, 5vw, 4rem) 0; }
+.reel-song .glow { position: absolute; z-index: -2; left: 0; top: 50%; width: 100%; height: 160%; object-fit: cover; transform: translateY(-50%); filter: blur(60px) saturate(1.2); opacity: .6; }
+.reel-song::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(10,10,12,.35), rgba(10,10,12,.88) 55%); }
+.reel-song .wrap { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: clamp(1.5rem, 5vw, 4.5rem); align-items: center; }
+.reel-song .cover { position: relative; display: block; border-radius: var(--radius); overflow: hidden; box-shadow: 0 24px 60px rgba(0,0,0,.6); }
+.reel-song .cover img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.reel-song .cover i { position: absolute; right: 1rem; bottom: 1rem; width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; background: var(--grad); box-shadow: 0 6px 24px rgba(0,0,0,.6); transition: transform .2s; }
+.reel-song .cover:hover i { transform: scale(1.08); }
+.reel-song .cover:focus-visible { outline: 3px solid var(--gold-2); outline-offset: 4px; }
+.reel-song .cover svg { width: 28px; fill: #0a0a0c; }
+.reel-song .slug { font-family: var(--script); font-size: 1rem; color: var(--gold-2); margin: 0 0 .7rem; }
+.reel-song h2 { font-size: clamp(1.9rem, 4.4vw, 3.3rem); margin: 0 0 .5rem; }
+.reel-song .scene { font-size: clamp(1.05rem, 1.7vw, 1.3rem); line-height: 1.6; font-style: italic; margin: 0 0 1.4rem; max-width: 32rem; }
+.reel-song dl { display: flex; flex-wrap: wrap; gap: .8rem 2.6rem; margin: 0; font-family: var(--sub); }
+.reel-song dt { color: var(--gold); font-size: .85rem; }
+.reel-song dd { margin: 0; }
+
+@media (max-width: 700px) {
+  .film-hero { display: block; min-height: 0; }
+  .film-hero > img { position: relative; height: auto; aspect-ratio: 1.1; object-position: 86% 50%; }
+  .film-hero::after { background: linear-gradient(transparent 28%, #000 56%); }
+  .film-hero .copy { max-width: none; padding: 0 0 1.5rem; margin-top: -3.5rem; }
+  .reel-song .wrap { grid-template-columns: 1fr; gap: 1.4rem; }
+  .reel-song::before { background: linear-gradient(rgba(10,10,12,.25), rgba(10,10,12,.88) 65%); }
+}
