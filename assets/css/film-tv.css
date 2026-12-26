@@ -6,13 +6,8 @@
 
 /* Text sizes come from the shared list at the top of style.css */
 
-/* How it works: three steps */
+/* The band behind the three points (the points themselves are .points in style.css) */
 .film-how { padding: clamp(2.5rem, 6vw, 4.5rem) 0; background: var(--bg-2); }
-.film-how ol { list-style: none; counter-reset: s; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.4rem, 3vw, 2.6rem); }
-.film-how li { counter-increment: s; border-top: 2px solid var(--gold); padding-top: 1rem; }
-.film-how li::before { content: counter(s); font-family: var(--display); font-size: 2.6rem; line-height: 1; color: var(--gold); }
-.film-how h3 { margin: .6rem 0 .5rem; }
-.film-how p { line-height: 1.6; margin: 0; }
 .film-songs-head { padding-top: clamp(2.5rem, 6vw, 4.5rem); scroll-margin-top: 70px; }
 
 .film-note { padding: 1.2rem 0 0; }
@@ -26,7 +21,7 @@
 .reel-song .wrap { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: clamp(1.5rem, 5vw, 4.5rem); align-items: center; }
 .reel-song .cover { position: relative; display: block; border-radius: var(--radius); overflow: hidden; box-shadow: 0 24px 60px rgba(0,0,0,.6); }
 .reel-song .cover img { width: 100%; aspect-ratio: 1; object-fit: cover; }
-.reel-song .cover i { position: absolute; right: 1rem; bottom: 1rem; min-height: 56px; padding: 0 1.4rem 0 1.1rem; border-radius: 999px; display: flex; align-items: center; gap: .5rem; font: 600 1.15rem var(--sub); color: #0a0a0c; background: linear-gradient(135deg, var(--gold-2), var(--gold)); box-shadow: 0 6px 24px rgba(0,0,0,.6); transition: transform .2s; }
+.reel-song .cover i { position: absolute; right: 1rem; bottom: 1rem; min-height: 56px; padding: 0 1.4rem 0 1.1rem; border-radius: 999px; display: flex; align-items: center; gap: .5rem; font: 600 1.15rem var(--sub); color: #0a0a0c; background: var(--gold); box-shadow: 0 6px 24px rgba(0,0,0,.6); transition: transform .2s; }
 .reel-song .cover:hover i { transform: scale(1.08); }
 .reel-song .cover:focus-visible { outline: 3px solid var(--gold-2); outline-offset: 4px; }
 .reel-song .cover svg { width: 24px; fill: #0a0a0c; }
@@ -38,7 +33,6 @@
 .reel-song .mood { margin: 0 0 .3rem; }
 
 @media (max-width: 700px) {
-  .film-how ol { grid-template-columns: 1fr; }
   .reel-song .wrap { grid-template-columns: 1fr; gap: 1.4rem; }
   .reel-song::before { background: linear-gradient(rgba(10,10,12,.25), rgba(10,10,12,.88) 65%); }
 }
