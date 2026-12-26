@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="en-GB" class="art-page">
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Art | Hunter Blue</title>
-<meta name="description" content="The art of Hunter Blue: portraits and cover artwork, full screen.">
+<meta name="description" content="The art of Hunter Blue: portraits and cover artwork.">
 <link rel="canonical" href="https://www.hunter-blue.com/art.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Art | Hunter Blue">
-<meta property="og:description" content="The art of Hunter Blue: portraits and cover artwork, full screen.">
+<meta property="og:description" content="The art of Hunter Blue: portraits and cover artwork.">
 <meta property="og:url" content="https://www.hunter-blue.com/art.html">
 <meta property="og:image" content="https://www.hunter-blue.com/assets/img/og-default.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=40">
+<link rel="stylesheet" href="assets/css/style.css?v=41">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -41,24 +41,30 @@
   </div>
 </header>
 <main id="main">
-<!-- ART: one <figure> per picture, top to bottom. Pictures live in assets/img/art/.
-     To add one, copy a figure line and change the picture name and description (alt).
-     To reorder, move the lines.
-       plate         = fills the whole screen (best for wide photos)
-       plate tall    = an upright photo: fills a phone, shown whole on iPad (sideways) and computer
-       plate whole   = always shown whole (album covers, so no lettering is cut off)
-       background    = the colour around the picture
-       --focus       = which part to keep in view when the edges are cropped (across, down) -->
-<figure class="plate first" style="background:#050506;--focus:88% 50%"><img src="assets/img/art/cat-mask.jpg" alt="Hunter Blue in a jewelled black cat mask and crystal necklace"><figcaption><h1>Art</h1></figcaption></figure>
-<figure class="plate tall left" style="background:#1d1645;--focus:78% 50%"><img src="assets/img/art/red-scarf.jpg" alt="Hunter Blue throwing a sheer red scarf into the air" loading="lazy"></figure>
-<figure class="plate tall" style="background:#dadadb;--focus:66% 30%"><img src="assets/img/art/lace-mask.jpg" alt="Black and white portrait of Hunter Blue in a lace cat mask and harness" loading="lazy"></figure>
-<figure class="plate" style="background:#e3e4e6;--focus:4% 50%"><img src="assets/img/art/pink-gloves.jpg" alt="Hunter Blue reclining in white tulle, black boots and hot pink gloves" loading="lazy"></figure>
-<figure class="plate whole" style="background:#000;--focus:50% 50%"><img src="assets/img/art/let-me-down-easy.jpg" alt="Let Me Down Easy cover: Hunter Blue with a blue painted face and gold stars" loading="lazy"></figure>
-<figure class="plate" style="background:#fff;--focus:80% 50%"><img src="assets/img/art/gold-pattern.jpg" alt="Hunter Blue in a black hat and a baroque floral jacket against a gold pattern" loading="lazy"></figure>
-<figure class="plate tall" style="background:#120a08;--focus:50% 40%"><img src="assets/img/art/autumn.jpg" alt="Hunter Blue among glowing autumn leaves" loading="lazy"></figure>
-<figure class="plate" style="background:#e6e6ea;--focus:44% 50%"><img src="assets/img/art/red-gloves.jpg" alt="Hunter Blue in a crystal headpiece, red lace and red gloves" loading="lazy"></figure>
-<figure class="plate whole" style="background:#07090b;--focus:50% 50%"><img src="assets/img/art/tremble-below.jpg" alt="Tremble Below cover: Hunter Blue&rsquo;s face behind strings of jewels" loading="lazy"></figure>
-<figure class="plate whole" style="background:#2c0710;--focus:50% 50%"><img src="assets/img/art/stuntman.jpg" alt="Stuntman cover: Hunter Blue in a red hat and red satin" loading="lazy"></figure>
+<section class="art-show">
+  <div class="wrap center"><h1>Art</h1><hr class="rule"></div>
+  <!-- ART: one <figure> per picture, left to right. Pictures live in assets/img/art/.
+       To add one, copy a figure line, then change the picture name, its alt text (says what is in the picture, for
+       people who can't see it), the title (h2) and the description (p). To reorder, move the lines.
+       Every picture is shown as a square. "object-position" picks the part to keep (across, down). -->
+  <div class="lookbook" data-lookbook>
+    <button class="lb-prev" aria-label="Previous picture">&larr;</button>
+    <button class="lb-next" aria-label="Next picture">&rarr;</button>
+    <div class="lb-row" tabindex="0" role="group" aria-label="Pictures, swipe or use the arrow keys">
+      <figure><img src="assets/img/art/cat-mask.jpg" alt="Hunter Blue in a jewelled black cat mask and crystal necklace" style="object-position:95% 50%"><figcaption><h2>Nine Lives, One Night</h2><p>Darkness holds its breath while crystal does the talking. The mask hides the face, and somehow reveals everything.</p></figcaption></figure>
+      <figure><img src="assets/img/art/red-scarf.jpg" alt="Hunter Blue throwing a sheer red scarf into the air" style="object-position:50% 50%"><figcaption><h2>The Unveiling</h2><p>A study in motion and defiance. Silk becomes weather, and the figure steps out of the storm entirely unbothered.</p></figcaption></figure>
+      <figure><img src="assets/img/art/lace-mask.jpg" alt="Black and white portrait of Hunter Blue in a lace cat mask and harness" style="object-position:50% 12%" loading="lazy"><figcaption><h2>Hush</h2><p>The juxtaposition of light and dark, softness and restraint. Lace whispers, leather answers, and one finger asks us to keep the secret.</p></figcaption></figure>
+      <figure><img src="assets/img/art/pink-gloves.jpg" alt="Hunter Blue reclining in white tulle, black boots and hot pink gloves" style="object-position:0% 50%" loading="lazy"><figcaption><h2>Odalisque in Latex</h2><p>The classical reclining nude, reimagined and very much overdressed. Tulle dissolves into shadow; the pink refuses to.</p></figcaption></figure>
+      <figure><img src="assets/img/art/let-me-down-easy.jpg" alt="Let Me Down Easy cover: Hunter Blue with a blue painted face and gold stars" loading="lazy"><figcaption><h2>Let Me Down Easy</h2><p>The face as canvas. Blue melancholy, scattered with gold, asks whether heartbreak might be its own constellation.</p></figcaption></figure>
+      <figure><img src="assets/img/art/gold-pattern.jpg" alt="Hunter Blue in a black hat and a baroque floral jacket against a gold pattern" style="object-position:100% 50%" loading="lazy"><figcaption><h2>Baroque, Interrupted</h2><p>Ornament meets attitude. The veil belongs to another century; the look underneath it belongs entirely to this one.</p></figcaption></figure>
+      <figure><img src="assets/img/art/autumn.jpg" alt="Hunter Blue among glowing autumn leaves" style="object-position:50% 45%" loading="lazy"><figcaption><h2>The Quiet Between Leaves</h2><p>Fire at the edges, stillness at the centre. A rare moment without armour, half offered and half withheld.</p></figcaption></figure>
+      <figure><img src="assets/img/art/red-gloves.jpg" alt="Hunter Blue in a crystal headpiece, red lace and red gloves" style="object-position:42% 50%" loading="lazy"><figcaption><h2>Conducting the Rain</h2><p>Crystal falls like water, and red lace burns beneath it. The hands compose a music that only the body can hear.</p></figcaption></figure>
+      <figure><img src="assets/img/art/tremble-below.jpg" alt="Tremble Below cover: Hunter Blue&rsquo;s face behind strings of jewels" loading="lazy"><figcaption><h2>Tremble Below</h2><p>Identity in multiple exposure. Jewels slip, the self blurs, and the gaze is the only thing that stays still.</p></figcaption></figure>
+      <figure><img src="assets/img/art/stuntman.jpg" alt="Stuntman cover: Hunter Blue in a red hat and red satin" loading="lazy"><figcaption><h2>Stuntman</h2><p>Red upon red upon red. Glamour as a high-wire act, performed with no net and perfect lipstick.</p></figcaption></figure>
+    </div>
+  </div>
+  <p class="art-note">Draft titles and descriptions, just to show the idea</p>
+</section>
 
 <section id="contact" class="contact-band">
   <div class="wrap contact-row">
@@ -93,6 +99,6 @@
   </div>
 </footer>
 <script src="assets/js/bgvideo.js?v=9" defer></script>
-<script src="assets/js/site.js?v=10" defer></script>
+<script src="assets/js/site.js?v=11" defer></script>
 </body>
 </html>
