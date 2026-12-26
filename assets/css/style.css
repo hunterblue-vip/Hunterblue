@@ -459,3 +459,14 @@ section.page-top { padding-top: clamp(2rem, 4vw, 3rem); align-items: start; }
 .ask-link { display: inline-flex; align-items: center; min-height: 44px; font-family: var(--sub); font-size: var(--fs-title); font-weight: 500; color: var(--gold); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .35em; }
 .ask-link:hover { color: var(--gold); text-decoration-thickness: 2px; }
 .ask-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+
+/* Email chooser: the small box on computers when an email button is clicked (site.js) */
+.mail-box { width: min(420px, calc(100vw - 2rem)); padding: 2.2rem 2rem 1.6rem; border: 1px solid var(--gold); border-radius: var(--radius); background: var(--bg-2); color: var(--ink); text-align: center; }
+.mail-box::backdrop { background: rgba(0,0,0,.75); }
+.mail-box h2 { font-size: var(--fs-h3); margin: 0 0 1.4rem; }
+.mail-box .btn { display: flex; justify-content: center; width: 100%; margin: 0 0 .8rem; background: none; line-height: 1.75; cursor: pointer; }
+.mail-box .btn:hover { background: var(--gold); color: #0a0a0c; }
+.mail-box :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.mail-box p { min-height: 1.75em; margin: 0; font-size: var(--fs-small); }
+.mail-box textarea { width: 100%; height: 9rem; margin-top: .6rem; padding: .7rem; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--ink); font: var(--fs-small)/1.5 var(--body); }
+.mail-close { position: absolute; top: .4rem; right: .4rem; width: 44px; height: 44px; border: 0; background: none; color: var(--gold); font-size: 1.8rem; line-height: 1; cursor: pointer; }

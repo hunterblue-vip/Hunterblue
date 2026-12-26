@@ -57,6 +57,84 @@ document.querySelectorAll("[data-flow]").forEach(function (wrap) {
   window.addEventListener("load", function () { if (!stop) go(); });
 })();
 
+// Email chooser, on computers only. Many computers have no email app set up, so an
+// email button can do nothing there. This shows a small box instead: Gmail, Outlook,
+// email app or copy. It covers every email link on the site by itself, including new
+// songs and pictures. Phones and iPads skip it and open their email app as usual.
+window.chooseEmail = (function () {
+  var ua = navigator.userAgent;
+  var iPad = /Macintosh/.test(ua) && navigator.maxTouchPoints > 1; // iPads say they are Macs, but Macs have no touch screen
+  var computer = !iPad && !/iPhone|iPad|iPod|Android|Mobile/i.test(ua) &&
+    (/Windows/.test(ua) || window.matchMedia("(pointer: fine)").matches);
+  var box, mail;
+
+  // Splits a mailto: link into its address, subject and message
+  function read(href) {
+    var bits = href.replace(/^mailto:/i, "").split("?");
+    var m = { href: href, to: decodeURIComponent(bits[0]), subject: "", body: "" };
+    (bits[1] || "").split("&").forEach(function (pair) {
+      var at = pair.indexOf("=");
+      if (at > 0) m[pair.slice(0, at).toLowerCase()] = decodeURIComponent(pair.slice(at + 1)).replace(/\r\n/g, "\n");
+    });
+    return m;
+  }
+  function build() {
+    box = document.createElement("dialog");
+    box.className = "mail-box";
+    box.setAttribute("aria-labelledby", "mail-box-title");
+    box.innerHTML =
+      '<button class="mail-close" type="button" aria-label="Close">&times;</button>' +
+      '<h2 id="mail-box-title">Send your <span class="gold">email</span></h2>' +
+      '<a class="btn" data-gmail target="_blank" rel="noopener">Open in Gmail</a>' +
+      '<a class="btn" data-outlook target="_blank" rel="noopener">Open in Outlook</a>' +
+      '<a class="btn" data-app>Use my email app</a>' +
+      '<button class="btn" type="button" data-copy></button>' +
+      '<p role="status"></p>' +
+      '<textarea readonly hidden aria-label="Your message, ready to copy"></textarea>';
+    document.body.appendChild(box);
+    box.querySelector(".mail-close").addEventListener("click", function () { box.close(); });
+    box.addEventListener("click", function (e) { if (e.target === box) box.close(); }); // a click outside the box
+    box.querySelector("[data-copy]").addEventListener("click", copy);
+  }
+  function copy() {
+    var text = mail.subject || mail.body
+      ? "To: " + mail.to + "\nSubject: " + mail.subject + "\n\n" + mail.body
+      : mail.to;
+    function done() { box.querySelector("p").textContent = "Copied! Now paste it into a new email."; }
+    function byHand() { // the browser won't let us copy, so show the words ready to copy
+      var area = box.querySelector("textarea");
+      area.value = text;
+      area.hidden = false;
+      area.select();
+      box.querySelector("p").textContent = "Copy the words below into a new email.";
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, byHand);
+    else byHand();
+  }
+  // Shows the box and returns true, or returns false so the email app opens as usual
+  function choose(href) {
+    if (!computer || !window.HTMLDialogElement) return false;
+    if (!box) build();
+    mail = read(href);
+    var to = encodeURIComponent(mail.to), subject = encodeURIComponent(mail.subject), body = encodeURIComponent(mail.body);
+    box.querySelector("[data-gmail]").href = "https://mail.google.com/mail/?view=cm&fs=1&to=" + to + "&su=" + subject + "&body=" + body;
+    // This is Outlook for work accounts. Personal ones (Hotmail, Outlook.com) use a different address.
+    box.querySelector("[data-outlook]").href = "https://outlook.office.com/mail/deeplink/compose?to=" + to + "&subject=" + subject + "&body=" + body;
+    box.querySelector("[data-app]").href = mail.href;
+    box.querySelector("[data-copy]").textContent = mail.subject || mail.body ? "Copy the message" : "Copy the address";
+    box.querySelector("p").textContent = "";
+    box.querySelector("textarea").hidden = true;
+    box.showModal();
+    return true;
+  }
+  document.addEventListener("click", function (e) {
+    var link = e.target.closest && e.target.closest('a[href^="mailto:"]');
+    if (!link || link.closest(".mail-box")) return;
+    if (choose(link.href)) e.preventDefault();
+  });
+  return choose;
+})();
+
 // Booking form that opens a pre-filled email (no form service needed).
 // Add data-mailto-form and data-to="address" to a <form>; each field's name becomes a line.
 document.querySelectorAll("form[data-mailto-form]").forEach(function (form) {
@@ -74,7 +152,8 @@ document.querySelectorAll("form[data-mailto-form]").forEach(function (form) {
     });
     if (get("Message")) lines.push("", get("Message"));
     lines.push("", "(Sent from the Odyssey page on hunter-blue.com)");
-    location.href = "mailto:" + to + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n"));
+    var mail = "mailto:" + to + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n"));
+    if (!window.chooseEmail(mail)) location.href = mail;
   });
 });
 
