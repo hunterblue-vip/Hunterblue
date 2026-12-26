@@ -353,11 +353,6 @@ section[id] { scroll-margin-top: 90px; }
 .contact-row .sig-frame { margin: 0; width: clamp(110px, 22vw, 220px); }
 @media (min-width: 900px) { .site-footer .wrap { grid-template-columns: 1fr 1fr; } }
 .sig-frame.sig-centre { margin: 2.5rem auto 0; width: clamp(120px, 30vw, 200px); }
-/* "Coming soon" placeholders (Odyssey) */
-.ph.soon { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .7rem; min-height: 260px; border: 1px solid rgba(227,198,86,.35); background: radial-gradient(circle at 50% 40%, rgba(76,29,188,.45), transparent 65%), linear-gradient(160deg, #110e22, #0a0a0c); }
-.ph.soon img { width: 44px; height: 44px; opacity: .9; }
-.ph.soon b { font-family: var(--display); font-weight: 600; font-size: var(--fs-h3); letter-spacing: .06em; text-transform: uppercase; color: var(--ink); }
-.ph.soon small { font-family: var(--sub); font-size: .8rem; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
 /* Curator social feed: image-led tiles in our colours; long captions hidden */
 #curator-feed-default-feed-layout article p,
 #curator-feed-default-feed-layout article a[href*="/music/"],
@@ -398,32 +393,13 @@ section[id] { scroll-margin-top: 90px; }
 .flow.vids > * { flex-basis: clamp(200px, 26vw, 280px); }
 .flow.vids .vid .thumb { aspect-ratio: 1; }
 .flow.vids .vid .thumb img { position: absolute; left: 0; top: -16.7%; width: 100%; height: 133.4%; object-fit: cover; }
-/* Odyssey on phones: reel placeholder fits its 16:9 frame; two backstage tiles side by side */
-.video .ph.soon { min-height: 0; height: 100%; aspect-ratio: auto; }
-@media (max-width: 600px) {
-  .grid.three.backstage { grid-template-columns: 1fr 1fr; gap: .8rem; }
-  .backstage > :nth-child(3) { display: none; }
-  .backstage .ph.soon { min-height: 0; gap: .5rem; }
-  .backstage .ph.soon b { font-size: 1rem; }
-  .backstage .ph.soon img { width: 34px; height: 34px; }
-}
-@media (min-width: 601px) { .grid.three.backstage { grid-template-columns: repeat(3, 1fr); } .backstage .ph.soon { min-height: 0; } }
-/* Odyssey hero: snug under the menu */
-.hero.ody-hero { min-height: 0; align-items: start; }
-.hero.ody-hero .wrap { padding: 0 0 clamp(2rem, 5vw, 3rem); }
-/* Odyssey media: one Sneak peek box on phones, a 2x2 grid of small boxes on iPad and up */
-.ody-grid { display: none; }
-@media (min-width: 700px) {
-  .ody-media .ody-teaser { display: none; }
-  .ody-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; }
-  .ody-grid .ph.soon { min-height: 0; gap: .5rem; padding: .6rem; }
-  .ody-grid .ph.soon b { font-size: clamp(.95rem, 1.6vw, 1.2rem); }
-  .ody-grid .ph.soon img { width: 30px; height: 30px; }
-}
-/* Odyssey "The show": more breathing room */
-.ody-show > p:not(.eyebrow) { margin: 0 0 1.3rem; line-height: 1.9; }
-.ody-show .rule { margin-bottom: 1.8rem; }
-@media (min-width: 700px) { .ody-show { padding-block: 1rem; } .ody-show h2 { margin-bottom: .9rem; } }
+/* Odyssey: the show in words, then the key facts */
+.ody-show { padding-bottom: 0; }
+.ody-show .center p { margin: 0 auto 1.3rem; max-width: 46rem; line-height: 1.8; text-wrap: pretty; }
+.ody-tracks { padding: 0; }
+#book form.contact { margin-top: 2rem; }
+#book form .btn { justify-self: center; }
+#book .form-note { text-align: center; }
 /* Art page: big square pictures you swipe left and right; each description travels with its picture */
 .art-show .film-songs-head { padding-bottom: clamp(1rem, 3vw, 2rem); }
 .page-top .lead.art-about { margin-top: 1.1rem; text-wrap: balance; }
