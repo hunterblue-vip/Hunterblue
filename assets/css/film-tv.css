@@ -4,17 +4,15 @@
 .film-top { padding-bottom: clamp(2.5rem, 6vw, 4rem); }
 .film-top h1 { text-wrap: balance; }
 
-/* Everything on this page reads a size bigger than the rest of the site */
-main .lead { font-size: clamp(1.3rem, 2.6vw, 1.55rem); line-height: 1.6; }
-.film-note .todo { font-size: 1.1rem; }
+/* Text sizes come from the shared list at the top of style.css */
 
 /* How it works: three steps */
 .film-how { padding: clamp(2.5rem, 6vw, 4.5rem) 0; background: var(--bg-2); }
 .film-how ol { list-style: none; counter-reset: s; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.4rem, 3vw, 2.6rem); }
 .film-how li { counter-increment: s; border-top: 2px solid var(--gold); padding-top: 1rem; }
 .film-how li::before { content: counter(s); font-family: var(--display); font-size: 2.6rem; line-height: 1; color: var(--gold); }
-.film-how h3 { font-size: clamp(1.35rem, 2.5vw, 1.6rem); margin: .6rem 0 .5rem; }
-.film-how p { font-size: 1.25rem; line-height: 1.6; margin: 0; }
+.film-how h3 { margin: .6rem 0 .5rem; }
+.film-how p { line-height: 1.6; margin: 0; }
 .film-songs-head { padding-top: clamp(2.5rem, 6vw, 4.5rem); scroll-margin-top: 70px; }
 
 .film-note { padding: 1.2rem 0 0; }
@@ -32,11 +30,11 @@ main .lead { font-size: clamp(1.3rem, 2.6vw, 1.55rem); line-height: 1.6; }
 .reel-song .cover:hover i { transform: scale(1.08); }
 .reel-song .cover:focus-visible { outline: 3px solid var(--gold-2); outline-offset: 4px; }
 .reel-song .cover svg { width: 24px; fill: #0a0a0c; }
-.reel-song h3 { font-size: clamp(2.2rem, 5.2vw, 3.6rem); margin: 0 0 .9rem; }
+.reel-song h3 { font-size: var(--fs-h2); margin: 0 0 .9rem; }
 .reel-song p { margin: 0 0 1rem; max-width: 34rem; line-height: 1.55; }
-.reel-song .good { font-family: var(--sub); font-weight: 500; font-size: clamp(1.5rem, 3.2vw, 1.9rem); line-height: 1.3; color: var(--gold-2); }
-.reel-song .good span { display: block; font-size: 1.15rem; font-weight: 400; color: var(--gold); }
-.reel-song .scene, .reel-song .mood { font-size: clamp(1.2rem, 2.5vw, 1.4rem); }
+.reel-song .good { font-family: var(--sub); font-weight: 500; font-size: var(--fs-h3); line-height: 1.3; }
+.reel-song .good span { display: block; font-size: var(--fs-body); font-weight: 400; color: var(--gold); }
+.reel-song .scene, .reel-song .mood { font-size: var(--fs-lead); }
 .reel-song .mood { margin: 0 0 .3rem; }
 
 @media (max-width: 700px) {

@@ -26,12 +26,14 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 - **The titles and descriptions are made-up drafts** (Sheena, 26 Dec, to show Naz the idea; only the three song titles are real). Before launch, replace them with wording Naz approves and remove the `art-note` line. Never add invented years, photographers or exhibitions.
 
 ## Film & TV page (draft)
-- `film-tv.html` is for people who license music for films, TV and adverts. It's in the menu (Sheena, 26 Dec) but hidden from Google (`noindex`) until Naz approves it. Keep its words plain (no film jargon) and its text bigger than the other pages (Sheena, 26 Dec).
+- `film-tv.html` is for people who license music for films, TV and adverts. It's in the menu (Sheena, 26 Dec) but hidden from Google (`noindex`) until Naz approves it. Keep its words plain (no film jargon) (Sheena, 26 Dec).
 - Its songs live in `assets/js/film-songs.js`, one block per song. Fill in `best` (e.g. "1:12") and the play button starts there. Its styles are in `assets/css/film-tv.css`.
 - Only say a song has an instrumental or clean version once Naz confirms it.
 
 ## Brand
 - From the Hunter Blue Brand Book: **black, gold and royal indigo**, with pink only as a rare pop. All colours and fonts live in the `:root` block at the top of `assets/css/style.css`. To restyle the whole site, change them there.
+- **Text sizes** are the `--fs-` lines in the same `:root` block. Use only those, on every page, never a one-off size.
+- **Heading colours** (26 Dec): small line gold, heading all white, text underneath white. No gold words inside headings; gold is otherwise for buttons, links and lines.
 - Fonts: Cinzel (headings), Montserrat (menus, buttons, labels; stands in for Gotham), Libre Baskerville (body). Loaded from Google Fonts in each page's `<head>`.
 - Logo: `assets/img/brand/hb-diamond.png` (the gold Hb diamond). The indigo pattern band is `assets/img/brand/pattern.jpg`.
 - Album covers live in `assets/img/covers/` (taken from the EPK). Other images in `assets/img/` are temporary copies from the old site, so swap in the originals when they arrive.
