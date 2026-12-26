@@ -420,25 +420,24 @@ section[id] { scroll-margin-top: 90px; }
 .art-show { padding: clamp(1.4rem, 3vw, 2.2rem) 0 clamp(2rem, 5vw, 3.5rem); overflow: hidden; }
 .art-show h1 { margin-bottom: .25em; }
 .art-show .rule { margin-bottom: clamp(1.2rem, 2.5vw, 1.8rem); }
-.lookbook { --side: min(84vw, 760px, max(300px, 100vh - 420px)); --side: min(84vw, 760px, max(300px, 100svh - 420px)); position: relative; }
-.lb-row { display: flex; gap: clamp(1rem, 4vw, 3.5rem); overflow-x: auto; scroll-snap-type: x mandatory; padding-inline: calc(50% - var(--side) / 2); scrollbar-width: none; }
+/* --side is the size of the big picture: nearly the full width, but never taller than the screen can show */
+.lookbook { --side: min(88vw, 1000px, max(300px, 100vh - 200px)); --side: min(88vw, 1000px, max(300px, 100svh - 200px)); position: relative; }
+.lb-row { display: flex; gap: clamp(.8rem, 2vw, 1.8rem); overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; padding-inline: calc(50% - var(--side) / 2); scrollbar-width: none; }
 .lb-row::-webkit-scrollbar { display: none; }
 .lb-row:focus-visible { outline: 2px solid var(--gold); outline-offset: -2px; }
-.lb-row figure { flex: 0 0 var(--side); min-width: 0; margin: 0; scroll-snap-align: center; scroll-snap-stop: always; transition: opacity .45s; }
-.lb-row img { width: 100%; aspect-ratio: 1; object-fit: cover; background: var(--bg-2); }
-.lookbook.ready figure:not(.on) { opacity: .35; }
+.lb-row figure { flex: 0 0 var(--side); min-width: 0; margin: 0; scroll-snap-align: center; scroll-snap-stop: always; }
+.lb-row img { width: 100%; aspect-ratio: 1; object-fit: cover; background: var(--bg-2); will-change: transform; }
 .lb-row figcaption { padding-top: 1rem; text-align: center; }
-.lb-row h2 { display: grid; place-items: center; min-height: 46px; padding: 0 3.6rem; margin: 0 0 .6rem; font-size: clamp(1.05rem, 2.2vw, 1.5rem); text-wrap: balance; }
+.lb-row h2 { display: grid; place-items: center; min-height: 46px; padding: 0 3.6rem; margin: 0 0 .5rem; font-size: clamp(1.05rem, 2.2vw, 1.5rem); text-wrap: balance; }
 .lb-row p { text-wrap: balance; line-height: 1.6; margin: 0 auto; max-width: 34rem; color: var(--muted); }
 .lookbook button { position: absolute; z-index: 1; top: calc(var(--side) + 1rem); width: 46px; height: 46px; border-radius: 50%; border: 1px solid var(--gold); background: rgba(10,10,12,.75); color: var(--gold-2); font-size: 1.2rem; cursor: pointer; }
-.lookbook button:hover { background: var(--gold); color: #0a0a0c; }
+@media (hover: hover) { .lookbook button:hover { background: var(--gold); color: #0a0a0c; } }
 .lb-prev { left: calc(50% - var(--side) / 2); }
 .lb-next { right: calc(50% - var(--side) / 2); }
-@media (min-width: 700px) {
-  .lookbook { --side: min(74vw, 760px, max(300px, 100vh - 420px)); --side: min(74vw, 760px, max(300px, 100svh - 420px)); }
+/* Sideways iPad and computer: arrows sit either side of the picture, where there's room */
+@media (min-width: 700px) and (min-aspect-ratio: 5/4) {
   .lookbook button { top: calc(var(--side) / 2 - 23px); }
-  .lb-row h2 { min-height: 0; padding: 0; margin-bottom: .35rem; }
-  .lb-prev { left: calc(50% - var(--side) / 2 - 70px); }
-  .lb-next { right: calc(50% - var(--side) / 2 - 70px); }
+  .lb-prev { left: calc(50% - var(--side) / 2 - 60px); }
+  .lb-next { right: calc(50% - var(--side) / 2 - 60px); }
 }
 .art-note { margin: 1.4rem 1rem 0; text-align: center; font-family: var(--sub); font-size: .8rem; color: var(--muted); }
