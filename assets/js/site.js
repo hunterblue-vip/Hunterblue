@@ -112,6 +112,14 @@ document.querySelectorAll("[data-lookbook]").forEach(function (book) {
   });
   pics.forEach(function (p, i) { p.addEventListener("click", function () { if (i !== now) go(i); }); });
   row.addEventListener("scroll", redraw, { passive: true });
-  window.addEventListener("resize", redraw);
+  // Turning the iPad or phone changes the picture size, so put the same picture back in the middle
+  var wide = window.innerWidth;
+  window.addEventListener("resize", function () {
+    if (window.innerWidth !== wide) {
+      wide = window.innerWidth;
+      row.scrollLeft = pics[now].offsetLeft - pics[0].offsetLeft;
+    }
+    redraw();
+  });
   draw();
 });
