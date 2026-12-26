@@ -1,13 +1,8 @@
 /* Film & TV page only. Colours and fonts come from the :root block in style.css. */
 
-/* Opening shot: widescreen, title in the dark half of the frame */
-.film-hero { position: relative; isolation: isolate; overflow: hidden; padding: 0; background: #000; min-height: min(78vh, 720px); display: grid; }
-.film-hero > img { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; object-fit: cover; object-position: 70% 30%; }
-.film-hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(0,0,0,.75), transparent 60%), linear-gradient(transparent 75%, var(--bg)); }
-.film-hero .copy { max-width: min(40rem, 58%); padding: 0 0 3rem; }
-.film-hero .btn:not(.solid) { background: rgba(0,0,0,.55); }
-.film-hero h1 { text-wrap: balance; }
-.film-hero .lead { color: var(--ink); }
+/* Top of the page: plain, centred, same as the other pages (shared page-top styles in style.css) */
+.film-top { padding-bottom: clamp(2.5rem, 6vw, 4rem); }
+.film-top h1 { text-wrap: balance; }
 
 /* Everything on this page reads a size bigger than the rest of the site */
 main .lead { font-size: clamp(1.3rem, 2.6vw, 1.55rem); line-height: 1.6; }
@@ -45,12 +40,6 @@ main .lead { font-size: clamp(1.3rem, 2.6vw, 1.55rem); line-height: 1.6; }
 .reel-song .mood { margin: 0 0 .3rem; }
 
 @media (max-width: 700px) {
-  .film-hero { min-height: 0; }
-  .film-hero > img { position: relative; order: 1; height: auto; aspect-ratio: 1.1; object-position: 86% 50%; }
-  .film-hero::after { background: linear-gradient(transparent 80%, var(--bg)); }
-  .film-hero .copy { max-width: none; padding: 0; text-align: center; }
-  .film-hero .rule { margin-inline: auto; }
-  .film-hero .btns { justify-content: center; margin-bottom: 1.2rem; }
   .film-how ol { grid-template-columns: 1fr; }
   .reel-song .wrap { grid-template-columns: 1fr; gap: 1.4rem; }
   .reel-song::before { background: linear-gradient(rgba(10,10,12,.25), rgba(10,10,12,.88) 65%); }
