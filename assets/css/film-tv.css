@@ -1,4 +1,4 @@
-/* Film & TV page only. Colours and fonts come from the :root block in style.css. */
+/* Film & TV page and Art page (the two sales pages, which share a layout). Colours and fonts come from the :root block in style.css. */
 
 /* Top of the page: plain, centred, same as the other pages (shared page-top styles in style.css) */
 .film-top { padding-bottom: clamp(2.5rem, 6vw, 4rem); }

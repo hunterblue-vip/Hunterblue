@@ -22,7 +22,7 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 ## Art page
 - `art.html` is a lookbook: one big square picture at a time, swiped left and right. Pictures grow as they reach the middle and shrink as they leave, and each title and description moves with its picture. There is one `<figure>` line per picture, with the pictures in `assets/img/art/`. The note above the list explains how to add, move or crop one.
 - The current pictures are stand-ins from the EPK and Brand Book until Naz picks the real ones.
-- Under the pictures is a pitch to **curators and festival organisers, not shoppers** (wording approved by Sheena, 26 Dec). "Exhibit the work" opens an email to the team. No prices and no shop.
+- It is laid out like `film-tv.html` (pitch and buttons at the top, three ways to work together, then the pictures), because both are sales pages. They share `assets/css/film-tv.css`, so a change there shows on both. The pitch is for **curators and festival organisers, not shoppers** (wording approved by Sheena, 26 Dec). "Exhibit the work" opens an email to the team. No prices and no shop.
 - **The titles and descriptions are made-up drafts** (Sheena, 26 Dec, to show Naz the idea; only the three song titles are real). Before launch, replace them with wording Naz approves and remove the `art-note` line. Never add invented years, photographers or exhibitions.
 
 ## Film & TV page (draft)

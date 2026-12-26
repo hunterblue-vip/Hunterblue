@@ -424,7 +424,8 @@ section[id] { scroll-margin-top: 90px; }
 .ody-show .rule { margin-bottom: 1.8rem; }
 @media (min-width: 700px) { .ody-show { padding-block: 1rem; } .ody-show h2 { margin-bottom: .9rem; } }
 /* Art page: big square pictures you swipe left and right; each description travels with its picture */
-.art-show .btns { margin: 1.4rem 0 clamp(2.6rem, 6.5vw, 4rem); }
+.art-show .film-songs-head { padding-bottom: clamp(1rem, 3vw, 2rem); }
+.page-top .lead.art-about { margin-top: 1.1rem; text-wrap: balance; }
 .art-show { padding: 0 0 clamp(2rem, 5vw, 3.5rem); overflow: hidden; }
 /* --side is the size of the big picture: nearly the full width, but never taller than the screen can show */
 .lookbook { --side: min(88vw, 1000px, max(300px, 100vh - 200px)); --side: min(88vw, 1000px, max(300px, 100svh - 200px)); position: relative; }
@@ -447,14 +448,6 @@ section[id] { scroll-margin-top: 90px; }
   .lb-next { right: calc(50% - var(--side) / 2 - 60px); }
 }
 .art-note { margin: 1.4rem 1rem 0; text-align: center; font-family: var(--sub); font-size: var(--fs-small); color: var(--muted); }
-/* Art page: the pitch to galleries and festivals, under the pictures */
-.art-pitch { padding-top: clamp(1.5rem, 4vw, 3rem); }
-.art-pitch .ways { margin: clamp(2.2rem, 5vw, 3.2rem) 0 1.4rem; font-size: var(--fs-h2); }
-.art-pitch h2, .art-pitch h3, .art-pitch p { text-wrap: balance; }
-.art-pitch .card { text-align: center; }
-@media (min-width: 700px) { .art-pitch .grid { grid-template-columns: repeat(3, 1fr); gap: 1rem; } }
-.art-pitch .card p { line-height: 1.5; }
-.art-pitch h4 { margin: 0 0 .5rem; font: 600 var(--fs-h3)/1.25 var(--display); text-wrap: balance; letter-spacing: .06em; text-transform: uppercase; }
 /* Top of every menu page: small line (eyebrow), heading, gold rule, line underneath.
    Same place and same size on each page. Change it here and every page follows. */
 section.page-top { padding-top: clamp(2rem, 4vw, 3rem); align-items: start; }

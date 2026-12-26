@@ -19,7 +19,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=49">
+<link rel="stylesheet" href="assets/css/style.css?v=50">
+<link rel="stylesheet" href="assets/css/film-tv.css?v=6">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -42,9 +43,28 @@
   </div>
 </header>
 <main id="main">
-<section class="art-show page-top">
-  <div class="wrap center"><p class="eyebrow">Art</p><h1>The <span class="gold">Gallery</span></h1><hr class="rule"><p class="lead">Available for exhibitions, festivals and private collections</p>
-    <div class="btns"><a class="btn solid" href="mailto:hunterblueteam@gmail.com?subject=Exhibiting%20Hunter%20Blue%27s%20work&amp;body=Hi%20Hunter%20Blue%20team%2C%0A%0AI%27d%20love%20to%20%28exhibit%20/%20collect%20/%20plan%20an%20event%29%3A%20%0AVenue%20or%20event%3A%20%0ACity%3A%20%0ADates%3A%20%0A%0A">Exhibit the work</a></div></div>
+<!-- Laid out like film-tv.html on purpose, so the two sales pages look like a pair (they share assets/css/film-tv.css) -->
+<section class="film-top page-top">
+  <div class="wrap center">
+    <p class="eyebrow">Art</p>
+    <h1>The <span class="gold">Gallery</span></h1><hr class="rule">
+    <p class="lead">Available for exhibitions, festivals and private collections</p>
+    <p class="lead art-about">Bold, theatrical portraits celebrating identity, queerness and the joy of being unique. Show them in your gallery, festival or venue, or buy a piece for your collection.</p>
+    <div class="btns"><a class="btn solid" href="mailto:hunterblueteam@gmail.com?subject=Exhibiting%20Hunter%20Blue%27s%20work&amp;body=Hi%20Hunter%20Blue%20team%2C%0A%0AI%27d%20love%20to%20%28exhibit%20/%20collect%20/%20plan%20an%20event%29%3A%20%0AVenue%20or%20event%3A%20%0ACity%3A%20%0ADates%3A%20%0A%0A">Exhibit the work</a><a class="btn" href="#pictures">See the pictures</a></div>
+  </div>
+</section>
+<section class="film-how">
+  <div class="wrap">
+    <div class="center"><h2>Three ways to <span class="gold">work with us</span></h2><hr class="rule"></div>
+    <ol>
+      <li><h3>Exhibit</h3><p>Show the collection in your space</p></li>
+      <li><h3>Collect</h3><p>Buy a signed, limited edition print</p></li>
+      <li><h3>Make it an event</h3><p>Pair the exhibition with a live performance</p></li>
+    </ol>
+  </div>
+</section>
+<section class="art-show" id="pictures">
+  <div class="wrap center film-songs-head"><h2>Bring Hunter to your <span class="gold">walls</span></h2><hr class="rule"></div>
   <!-- ART: one <figure> per picture, left to right. Pictures live in assets/img/art/.
        To add one, copy a figure line, then change the picture name, its alt text (says what is in the picture, for
        people who can't see it), the title (h2) and the description (p). To reorder, move the lines.
@@ -66,19 +86,7 @@
     </div>
   </div>
   <p class="art-note">Draft titles and descriptions, just to show the idea</p>
-</section>
-
-<section class="art-pitch" id="exhibit">
-  <div class="wrap">
-    <div class="center"><h2>Bring Hunter to your <span class="gold">walls</span></h2><hr class="rule"><p class="lead">Bold, theatrical portraits celebrating identity, queerness and the joy of being unique. Show them in your gallery, festival or venue, or buy a piece for your collection.</p></div>
-    <h3 class="center ways">Three ways to <span class="gold">work with us</span></h3>
-    <div class="grid three">
-      <div class="card"><h4>Exhibit</h4><p>Show the collection in your space</p></div>
-      <div class="card"><h4>Collect</h4><p>Buy a signed, limited edition print</p></div>
-      <div class="card"><h4>Make it an event</h4><p>Pair the exhibition with a live performance</p></div>
-    </div>
-    <div class="center"><div class="btns"><a class="btn solid" href="mailto:hunterblueteam@gmail.com?subject=Exhibiting%20Hunter%20Blue%27s%20work&amp;body=Hi%20Hunter%20Blue%20team%2C%0A%0AI%27d%20love%20to%20%28exhibit%20/%20collect%20/%20plan%20an%20event%29%3A%20%0AVenue%20or%20event%3A%20%0ACity%3A%20%0ADates%3A%20%0A%0A">Exhibit the work</a></div></div>
-  </div>
+  <div class="center"><div class="btns"><a class="btn solid" href="mailto:hunterblueteam@gmail.com?subject=Exhibiting%20Hunter%20Blue%27s%20work&amp;body=Hi%20Hunter%20Blue%20team%2C%0A%0AI%27d%20love%20to%20%28exhibit%20/%20collect%20/%20plan%20an%20event%29%3A%20%0AVenue%20or%20event%3A%20%0ACity%3A%20%0ADates%3A%20%0A%0A">Exhibit the work</a></div></div>
 </section>
 
 <section id="contact" class="contact-band">
