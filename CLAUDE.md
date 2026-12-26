@@ -11,6 +11,7 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 - After changing a CSS or JS file, bump the `?v=` number on its links in every page so browsers fetch the new copy.
 - Use **relative links** (`music.html`, `assets/...`), so the site works both on the GitHub preview address and on hunter-blue.com.
 - Contact: Home, About, Music, Videos and Art each end with the same **contact section** (`<section id="contact">`: "Work with Hunter", the line, the Email the team button and the signature video), just above the footer. The menu Contact tab goes to Home's (`index.html#contact`). To change the copy or the email address, change it on all five pages.
+- **Email buttons**: write them as normal `mailto:` links. On computers, `assets/js/site.js` shows a small box for every one (Gmail, Outlook, email app or copy the message), and for the Odyssey booking form (Sheena, 26 Dec). Phones and iPads open their email app as usual. New songs and pictures get it automatically.
 - The folders `about-hunter/`, `news/`, `get-more/`, `music-downloads/`, `visual-stories/`, `stylist/`, `music/` and `video/` are redirects from the old Wix site. Keep them.
 
 ## Music and videos (newest first)
