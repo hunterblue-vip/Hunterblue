@@ -400,7 +400,19 @@ section[id] { scroll-margin-top: 90px; }
 /* Odyssey: the show in words, then the key facts */
 .ody-show { padding-bottom: 0; }
 .ody-show .center p { margin: 0 auto 1.3rem; max-width: 46rem; line-height: 1.8; text-wrap: pretty; }
-.ody-tracks { padding: 0; }
+.ody-call { margin: 1.6rem 0 0; }
+/* Odyssey "Coming soon" placeholders: three pictures in a row, and one album */
+.ph.soon { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .7rem; border: 1px solid var(--line); background: radial-gradient(circle at 50% 40%, rgba(76,29,188,.45), transparent 65%), linear-gradient(160deg, #110e22, #0a0a0c); }
+.ph.soon b { font-family: var(--display); font-weight: 600; font-size: var(--fs-h3); line-height: 1.2; letter-spacing: .06em; text-transform: uppercase; color: var(--ink); }
+.ph.soon small { font-family: var(--sub); font-size: var(--fs-small); color: var(--gold); }
+.ody-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.6rem, 2vw, 1.5rem); }
+.ody-row > img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: var(--radius); }
+.ody-album { width: min(100%, 340px); margin: 0 auto; }
+@media (max-width: 700px) {
+  .ody-row .ph.soon { padding: .4rem; gap: .35rem; aspect-ratio: 3 / 4; }
+  .ody-row .ph.soon b { font-size: var(--fs-small); letter-spacing: .02em; }
+  .ody-row .ph.soon img { width: 30px; height: 30px; }
+}
 #book form.contact { margin-top: 2rem; }
 #book form .btn { justify-self: center; }
 #book .form-note { text-align: center; }
