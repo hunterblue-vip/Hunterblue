@@ -423,7 +423,7 @@ section[id] { scroll-margin-top: 90px; }
 .ody-show .rule { margin-bottom: 1.8rem; }
 @media (min-width: 700px) { .ody-show { padding-block: 1rem; } .ody-show h2 { margin-bottom: .9rem; } }
 /* Art page: big square pictures you swipe left and right; each description travels with its picture */
-.art-show .btns { margin: 1.1rem 0 1.6rem; }
+.art-show .btns { margin: 1.4rem 0 clamp(2.6rem, 6.5vw, 4rem); }
 .art-show { padding: 0 0 clamp(2rem, 5vw, 3.5rem); overflow: hidden; }
 /* --side is the size of the big picture: nearly the full width, but never taller than the screen can show */
 .lookbook { --side: min(88vw, 1000px, max(300px, 100vh - 200px)); --side: min(88vw, 1000px, max(300px, 100svh - 200px)); position: relative; }
