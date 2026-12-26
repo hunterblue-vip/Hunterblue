@@ -397,10 +397,8 @@ section[id] { scroll-margin-top: 90px; }
 .flow.vids > * { flex-basis: clamp(200px, 26vw, 280px); }
 .flow.vids .vid .thumb { aspect-ratio: 1; }
 .flow.vids .vid .thumb img { position: absolute; left: 0; top: -16.7%; width: 100%; height: 133.4%; object-fit: cover; }
-/* Odyssey: the show in words, then the key facts */
-.ody-show { padding-bottom: 0; }
-.ody-show .center p { margin: 0 auto 1.3rem; max-width: 46rem; line-height: 1.8; text-wrap: pretty; }
-.ody-call { margin: 1.6rem 0 0; }
+/* Odyssey: the line under the two moods and under the key facts */
+.ody-call { margin: 1.8rem 0 0; }
 /* Odyssey "Coming soon" placeholders: three pictures in a row, and one album */
 .ph.soon { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .7rem; border: 1px solid var(--line); background: radial-gradient(circle at 50% 40%, rgba(76,29,188,.45), transparent 65%), linear-gradient(160deg, #110e22, #0a0a0c); }
 .ph.soon b { font-family: var(--display); font-weight: 600; font-size: var(--fs-h3); line-height: 1.2; letter-spacing: .06em; text-transform: uppercase; color: var(--ink); }
