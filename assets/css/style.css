@@ -452,3 +452,6 @@ section.page-top { padding-top: clamp(2rem, 4vw, 3rem); align-items: start; }
   .nav ul { gap: clamp(.7rem, 1.6vw, 1.2rem); }
   .nav a { font-size: .8rem; letter-spacing: .1em; }
 }
+/* Phones: page headings a touch smaller, so the longest one (Tracks & Albums) stays on one line like the rest */
+@media (max-width: 480px) { .page-top h1:not(.eyebrow) { font-size: min(2.4rem, 8.1vw); letter-spacing: .04em; } }
+@media (max-width: 380px) { .page-top .eyebrow { letter-spacing: .15em; font-size: .78rem; } }
