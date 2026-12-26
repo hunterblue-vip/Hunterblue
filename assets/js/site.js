@@ -82,6 +82,17 @@ document.querySelectorAll("form[data-mailto-form]").forEach(function (form) {
 document.querySelectorAll("[data-lookbook]").forEach(function (book) {
   var row = book.querySelector(".lb-row");
   var pics = Array.prototype.slice.call(row.children);
+  // "Ask about this piece" under every description: opens an email with that picture's title already filled in
+  pics.forEach(function (p) {
+    var title = p.querySelector("h2").textContent.trim();
+    var ask = document.createElement("a");
+    ask.className = "ask-link";
+    ask.textContent = "Ask about this piece";
+    ask.setAttribute("aria-label", "Ask about this piece: " + title);
+    ask.href = "mailto:hunterblueteam@gmail.com?subject=" + encodeURIComponent("Ask about a piece: " + title) +
+      "&body=" + encodeURIComponent("Hi Hunter Blue team,\n\nI'd love to know more about \"" + title + "\".\n\nI'd like to (exhibit it / buy a print / something else): \nMy name and city: \n\nThank you!");
+    p.querySelector("figcaption").appendChild(ask);
+  });
   var now = 0, waiting = false;
   var calm = window.matchMedia("(prefers-reduced-motion: reduce)");
   // The picture in the middle is full size; the others shrink and fade the further away they are
@@ -96,7 +107,9 @@ document.querySelectorAll("[data-lookbook]").forEach(function (book) {
       img.style.transformOrigin = (away > 0 ? "0" : "100%") + " 50%";
       img.style.transform = calm.matches ? "" : "scale(" + (1 - .4 * far) + ")";
       img.style.opacity = 1 - .5 * far;
-      p.querySelector("figcaption").style.opacity = Math.max(0, 1 - 2 * far);
+      var words = p.querySelector("figcaption");
+      words.style.opacity = Math.max(0, 1 - 2 * far);
+      words.style.pointerEvents = far < .5 ? "" : "none"; // hidden words can't be tapped by accident
     });
   }
   function redraw() { if (!waiting) { waiting = true; requestAnimationFrame(draw); } }
