@@ -25,7 +25,7 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 - **The titles and descriptions are made-up drafts** (Sheena, 26 Dec, to show Naz the idea; only the three song titles are real). Before launch, replace them with wording Naz approves and remove the `art-note` line. Never add invented years, photographers or exhibitions.
 
 ## Film & TV page (draft)
-- `film-tv.html` is for people who license music for films, TV and adverts. It's in the menu (Sheena, 26 Dec) but hidden from Google (`noindex`) until Naz approves it.
+- `film-tv.html` is for people who license music for films, TV and adverts. It's in the menu (Sheena, 26 Dec) but hidden from Google (`noindex`) until Naz approves it. Keep its words plain (no film jargon) and its text bigger than the other pages (Sheena, 26 Dec).
 - Its songs live in `assets/js/film-songs.js`, one block per song. Fill in `best` (e.g. "1:12") and the play button starts there. Its styles are in `assets/css/film-tv.css`.
 - Only say a song has an instrumental or clean version once Naz confirms it.
 
