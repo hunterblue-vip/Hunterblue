@@ -77,3 +77,18 @@ document.querySelectorAll("form[data-mailto-form]").forEach(function (form) {
     location.href = "mailto:" + to + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n"));
   });
 });
+
+// Art page: the menu slides away as you scroll down, and comes back when you scroll up
+(function () {
+  var head = document.querySelector(".art-page .site-header");
+  if (!head) return;
+  var last = window.scrollY;
+  window.addEventListener("scroll", function () {
+    var y = window.scrollY;
+    if (Math.abs(y - last) < 6) return;
+    var menuOpen = head.querySelector(".nav.open");
+    head.classList.toggle("away", y > last && y > 90 && !menuOpen);
+    last = y;
+  }, { passive: true });
+  head.addEventListener("focusin", function () { head.classList.remove("away"); });
+})();
