@@ -18,6 +18,11 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 - Tapping a release opens its **DistroKid HyperFollow** page if it has a `link` (paste it into that release's line). Until then: Apple devices go to iTunes to buy, everyone else goes to his Spotify artist page.
 - Videos live in `assets/js/videos.js` (newest first). To add one, paste one line at the top with the code after "v=" in its YouTube link.
 
+## Film & TV page (draft)
+- `film-tv.html` is for people who license music for films, TV and adverts. It isn't in the menu yet and is hidden from Google (`noindex`) until Naz approves it.
+- Its songs live in `assets/js/film-songs.js`, one block per song. Fill in `best` (e.g. "1:12") and the play button starts there. Its styles are in `assets/css/film-tv.css`.
+- Only say a song has an instrumental or clean version once Naz confirms it.
+
 ## Brand
 - From the Hunter Blue Brand Book: **black, gold and royal indigo**, with pink only as a rare pop. All colours and fonts live in the `:root` block at the top of `assets/css/style.css`. To restyle the whole site, change them there.
 - Fonts: Cinzel (headings), Montserrat (menus, buttons, labels; stands in for Gotham), Libre Baskerville (body). Loaded from Google Fonts in each page's `<head>`.
