@@ -82,23 +82,27 @@ document.querySelectorAll("form[data-mailto-form]").forEach(function (form) {
 document.querySelectorAll("[data-lookbook]").forEach(function (book) {
   var row = book.querySelector(".lb-row");
   var pics = Array.prototype.slice.call(row.children);
-  var now = -1;
-  function mark() {
-    var mid = row.getBoundingClientRect().left + row.clientWidth / 2;
-    var best = 0, gap = Infinity;
+  var now = 0, waiting = false;
+  var calm = window.matchMedia("(prefers-reduced-motion: reduce)");
+  // The picture in the middle is full size; the others shrink and fade the further away they are
+  function draw() {
+    waiting = false;
+    var step = pics[1].offsetLeft - pics[0].offsetLeft;
     pics.forEach(function (p, i) {
-      var r = p.getBoundingClientRect();
-      var d = Math.abs(r.left + r.width / 2 - mid);
-      if (d < gap) { gap = d; best = i; }
+      var away = (p.offsetLeft - pics[0].offsetLeft - row.scrollLeft) / step; // 0 = in the middle, 1 = next one along
+      var far = Math.min(1, Math.abs(away));
+      if (Math.abs(away) < .5) now = i;
+      var img = p.querySelector("img");
+      img.style.transformOrigin = (away > 0 ? "0" : "100%") + " 50%";
+      img.style.transform = calm.matches ? "" : "scale(" + (1 - .4 * far) + ")";
+      img.style.opacity = 1 - .5 * far;
+      p.querySelector("figcaption").style.opacity = Math.max(0, 1 - 2 * far);
     });
-    if (best === now) return;
-    now = best;
-    pics.forEach(function (p, i) { p.classList.toggle("on", i === now); });
   }
+  function redraw() { if (!waiting) { waiting = true; requestAnimationFrame(draw); } }
   function go(i) {
     i = (i + pics.length) % pics.length; // after the last picture, back to the first
-    var calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    row.scrollTo({ left: pics[i].offsetLeft - pics[0].offsetLeft, behavior: calm ? "auto" : "smooth" });
+    row.scrollTo({ left: pics[i].offsetLeft - pics[0].offsetLeft, behavior: calm.matches ? "auto" : "smooth" });
   }
   book.querySelector(".lb-prev").addEventListener("click", function () { go(now - 1); });
   book.querySelector(".lb-next").addEventListener("click", function () { go(now + 1); });
@@ -107,8 +111,7 @@ document.querySelectorAll("[data-lookbook]").forEach(function (book) {
     if (e.key === "ArrowLeft") { e.preventDefault(); go(now - 1); }
   });
   pics.forEach(function (p, i) { p.addEventListener("click", function () { if (i !== now) go(i); }); });
-  row.addEventListener("scroll", mark, { passive: true });
-  window.addEventListener("resize", mark);
-  mark();
-  book.classList.add("ready");
+  row.addEventListener("scroll", redraw, { passive: true });
+  window.addEventListener("resize", redraw);
+  draw();
 });

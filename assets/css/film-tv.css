@@ -2,11 +2,11 @@
 :root { --script: "Courier Prime", "Courier New", Courier, monospace; } /* screenplay scene headings */
 
 /* Opening shot: widescreen, title in the dark half of the frame */
-.film-hero { position: relative; isolation: isolate; overflow: hidden; padding: 0; background: #000; min-height: min(78vh, 720px); display: grid; align-items: center; }
+.film-hero { position: relative; isolation: isolate; overflow: hidden; padding: 0; background: #000; min-height: min(78vh, 720px); display: grid; }
 .film-hero > img { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; object-fit: cover; object-position: 70% 30%; }
 .film-hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(0,0,0,.75), transparent 60%), linear-gradient(transparent 75%, var(--bg)); }
-.film-hero .copy { max-width: min(34rem, 52%); padding: 4rem 0; }
-.film-hero h1 { font-size: clamp(2.3rem, 5vw, 4rem); text-wrap: balance; }
+.film-hero .copy { max-width: min(40rem, 58%); padding: 0 0 3rem; }
+.film-hero h1 { text-wrap: balance; }
 .film-hero .lead { color: var(--ink); }
 
 .film-note { padding: 1.2rem 0 0; }
@@ -32,10 +32,11 @@
 .reel-song dd { margin: 0; }
 
 @media (max-width: 700px) {
-  .film-hero { display: block; min-height: 0; }
-  .film-hero > img { position: relative; height: auto; aspect-ratio: 1.1; object-position: 86% 50%; }
-  .film-hero::after { background: linear-gradient(transparent 28%, #000 56%); }
-  .film-hero .copy { max-width: none; padding: 0 0 1.5rem; margin-top: -3.5rem; }
+  .film-hero { min-height: 0; }
+  .film-hero > img { position: relative; order: 1; height: auto; aspect-ratio: 1.1; object-position: 86% 50%; }
+  .film-hero::after { background: linear-gradient(transparent 80%, var(--bg)); }
+  .film-hero .copy { max-width: none; padding: 0; text-align: center; }
+  .film-hero .rule { margin-inline: auto; }
   .reel-song .wrap { grid-template-columns: 1fr; gap: 1.4rem; }
   .reel-song::before { background: linear-gradient(rgba(10,10,12,.25), rgba(10,10,12,.88) 65%); }
 }
