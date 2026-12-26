@@ -416,3 +416,19 @@ section[id] { scroll-margin-top: 90px; }
 .ody-show > p:not(.eyebrow) { margin: 0 0 1.3rem; line-height: 1.9; }
 .ody-show .rule { margin-bottom: 1.8rem; }
 @media (min-width: 700px) { .ody-show { padding-block: 1rem; } .ody-show h2 { margin-bottom: .9rem; } }
+/* Art page: full-screen lookbook, one picture per screen (see the note in art.html) */
+.art-page { scroll-snap-type: y proximity; }
+.art-page .site-header { transition: transform .35s ease; }
+.art-page .site-header.away { transform: translateY(-101%); }
+.plate { position: relative; margin: 0; height: 100vh; height: 100svh; overflow: hidden; scroll-snap-align: start; }
+.plate img { width: 100%; height: 100%; object-fit: cover; object-position: var(--focus, 50% 50%); }
+.plate.first { height: calc(100vh - 85px); height: calc(100svh - 85px); scroll-snap-align: end; }
+.plate.whole img { object-fit: contain; }
+@media (min-aspect-ratio: 4/5) {
+  .plate.tall img { object-fit: contain; object-position: center; }
+  .plate.tall.left img { object-position: left bottom; }
+}
+.plate figcaption { position: absolute; left: 0; bottom: 0; padding: clamp(1.5rem, 5vw, 4rem); }
+.plate h1 { margin: 0; font-size: clamp(4rem, 14vw, 10rem); line-height: .9; color: var(--ink); text-shadow: 0 2px 30px rgba(0,0,0,.6); }
+@media (max-width: 720px) { .plate.first { height: calc(100vh - 71px); height: calc(100svh - 71px); } }
+@media (prefers-reduced-motion: reduce) { .art-page { scroll-snap-type: none; } }

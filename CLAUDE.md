@@ -5,11 +5,11 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 
 ## How the site is built
 - Plain HTML and CSS, hosted on GitHub Pages. There's no build step and no framework.
-- Pages: `index.html` (home), `music.html`, `videos.html`, `odyssey.html`, `about.html`, `thanks.html` (after a form is sent), `404.html`.
+- Pages: `index.html` (home), `music.html`, `videos.html`, `art.html`, `odyssey.html`, `about.html`, `thanks.html` (after a form is sent), `404.html`.
 - The header and footer are **copied into every page**. If you change the menu or the footer, change it on every page.
 - After changing a CSS or JS file, bump the `?v=` number on its links in every page so browsers fetch the new copy.
 - Use **relative links** (`music.html`, `assets/...`), so the site works both on the GitHub preview address and on hunter-blue.com.
-- Contact: Home, About, Music and Videos each end with the same **contact section** (`<section id="contact">`: "Work with Hunter", the line, the Email the team button and the signature video), just above the footer. The menu Contact tab goes to Home's (`index.html#contact`). To change the copy or the email address, change it on all four pages.
+- Contact: Home, About, Music, Videos and Art each end with the same **contact section** (`<section id="contact">`: "Work with Hunter", the line, the Email the team button and the signature video), just above the footer. The menu Contact tab goes to Home's (`index.html#contact`). To change the copy or the email address, change it on all five pages.
 - The folders `about-hunter/`, `news/`, `get-more/`, `music-downloads/`, `visual-stories/`, `stylist/`, `music/` and `video/` are redirects from the old Wix site. Keep them.
 
 ## Music and videos (newest first)
@@ -17,6 +17,11 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 - To add a new release, add **one line at the top** of the list (newest first). Use the number from the end of its Apple Music link as `id`.
 - Tapping a release opens its **DistroKid HyperFollow** page if it has a `link` (paste it into that release's line). Until then: Apple devices go to iTunes to buy, everyone else goes to his Spotify artist page.
 - Videos live in `assets/js/videos.js` (newest first). To add one, paste one line at the top with the code after "v=" in its YouTube link.
+
+## Art page
+- `art.html` is a full-screen lookbook: one `<figure class="plate">` line per picture, in order, with the pictures in `assets/img/art/`. The note at the top of the list explains how to add, move or crop one.
+- The current pictures are stand-ins from the EPK and Brand Book until Naz picks the real ones. Nothing is for sale here.
+- Only add titles, years or photographer credits that Naz has confirmed.
 
 ## Film & TV page (draft)
 - `film-tv.html` is for people who license music for films, TV and adverts. It isn't in the menu yet and is hidden from Google (`noindex`) until Naz approves it.
