@@ -251,7 +251,6 @@ textarea { min-height: 150px; resize: vertical; }
 .video-hero .bg iframe, .video-hero .bg video { position: absolute; top: 50%; left: 50%; width: max(100%, 177.78vh); height: max(100%, 56.25vw); min-height: 100%; transform: translate(-50%, -50%) scale(1.25); border: 0; object-fit: cover; }
 .video-hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(to bottom, rgba(11,11,13,.25) 0%, rgba(11,11,13,.45) 60%, var(--bg) 100%); pointer-events: none; }
 @media (prefers-reduced-motion: reduce) { .video-hero .bg iframe, .video-hero .bg video { display: none; } }
-.video-hero.text-low { align-items: end; }
 
 /* Brand touches: indigo pattern band, indigo tint, body size */
 body { font-size: 16px; line-height: 1.75; }
@@ -281,13 +280,12 @@ h1, h2, h3 { font-weight: 600; letter-spacing: .06em; }
 @media (max-width: 900px) { .glance { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 560px) { .glance { grid-template-columns: 1fr; } }
 /* Home hero as a full-screen video */
-.home-hero.video-hero { min-height: calc(100vh - 70px); padding: 2rem 0; }
+.home-hero.video-hero { min-height: calc(100vh - 70px); }
 .home-hero.video-hero .stage { width: 100%; }
 .home-hero.video-hero .side .label { text-shadow: 0 2px 20px rgba(0,0,0,.85); }
-@media (max-width: 820px) { .home-hero.video-hero { align-items: end; min-height: 75vh; } .home-hero.video-hero .side { background: rgba(10,10,12,.55); } }
+@media (max-width: 820px) { .home-hero.video-hero { min-height: 75vh; } .home-hero.video-hero .side { background: rgba(10,10,12,.55); } }
 /* Home hero words over the video */
 .hero-words { text-shadow: 0 2px 22px rgba(0,0,0,.85); }
-.hero-name { font-size: clamp(1rem, 1.6vw, 1.3rem); font-family: var(--sub); font-weight: 500; letter-spacing: .5em; color: var(--gold); margin: 0 0 1.2rem; }
 .hero-quote { font-family: var(--sub); line-height: 1.1; margin: 0 auto; color: #f3ead8; }
 .hero-quote .sm { font-size: clamp(1rem, 2vw, 1.6rem); font-weight: 400; }
 .hero-quote .md { font-family: "Cormorant Unicase", var(--display); font-size: clamp(1.2rem, 2.4vw, 1.9rem); }
@@ -397,11 +395,10 @@ section[id] { scroll-margin-top: 90px; }
   .backstage .ph.soon b { font-size: 1rem; }
   .backstage .ph.soon img { width: 34px; height: 34px; }
 }
-@media (min-width: 601px) { .grid.three.backstage { grid-template-columns: repeat(3, 1fr); } }
-/* Odyssey hero: snug under the menu, bigger and bolder title */
+@media (min-width: 601px) { .grid.three.backstage { grid-template-columns: repeat(3, 1fr); } .backstage .ph.soon { min-height: 0; } }
+/* Odyssey hero: snug under the menu */
 .hero.ody-hero { min-height: 0; align-items: start; }
-.hero.ody-hero .wrap { padding: clamp(2.5rem, 6vw, 4rem) 0 clamp(2rem, 5vw, 3rem); }
-.ody-hero h1 { font-size: clamp(3.2rem, 10vw, 6.2rem); font-weight: 700; letter-spacing: .08em; margin-bottom: .3em; }
+.hero.ody-hero .wrap { padding: 0 0 clamp(2rem, 5vw, 3rem); }
 /* Odyssey media: one Sneak peek box on phones, a 2x2 grid of small boxes on iPad and up */
 .ody-grid { display: none; }
 @media (min-width: 700px) {
@@ -417,10 +414,8 @@ section[id] { scroll-margin-top: 90px; }
 .ody-show .rule { margin-bottom: 1.8rem; }
 @media (min-width: 700px) { .ody-show { padding-block: 1rem; } .ody-show h2 { margin-bottom: .9rem; } }
 /* Art page: big square pictures you swipe left and right; each description travels with its picture */
-.art-show { padding: clamp(1.4rem, 3vw, 2.2rem) 0 clamp(2rem, 5vw, 3.5rem); overflow: hidden; }
-.art-show h1 { margin-bottom: .25em; }
-.art-show .rule { margin-bottom: clamp(1.2rem, 2.5vw, 1.8rem); }
-.lookbook { --side: min(84vw, 760px, max(300px, 100vh - 420px)); --side: min(84vw, 760px, max(300px, 100svh - 420px)); position: relative; }
+.art-show { padding: 0 0 clamp(2rem, 5vw, 3.5rem); overflow: hidden; }
+.lookbook { --side: min(84vw, 760px, max(300px, 100vh - 460px)); --side: min(84vw, 760px, max(300px, 100svh - 460px)); position: relative; }
 .lb-row { display: flex; gap: clamp(1rem, 4vw, 3.5rem); overflow-x: auto; scroll-snap-type: x mandatory; padding-inline: calc(50% - var(--side) / 2); scrollbar-width: none; }
 .lb-row::-webkit-scrollbar { display: none; }
 .lb-row:focus-visible { outline: 2px solid var(--gold); outline-offset: -2px; }
@@ -435,10 +430,18 @@ section[id] { scroll-margin-top: 90px; }
 .lb-prev { left: calc(50% - var(--side) / 2); }
 .lb-next { right: calc(50% - var(--side) / 2); }
 @media (min-width: 700px) {
-  .lookbook { --side: min(74vw, 760px, max(300px, 100vh - 420px)); --side: min(74vw, 760px, max(300px, 100svh - 420px)); }
+  .lookbook { --side: min(74vw, 760px, max(300px, 100vh - 460px)); --side: min(74vw, 760px, max(300px, 100svh - 460px)); }
   .lookbook button { top: calc(var(--side) / 2 - 23px); }
   .lb-row h2 { min-height: 0; padding: 0; margin-bottom: .35rem; }
   .lb-prev { left: calc(50% - var(--side) / 2 - 70px); }
   .lb-next { right: calc(50% - var(--side) / 2 - 70px); }
 }
 .art-note { margin: 1.4rem 1rem 0; text-align: center; font-family: var(--sub); font-size: .8rem; color: var(--muted); }
+/* Top of every menu page: small line (eyebrow), heading, gold rule, line underneath.
+   Same place and same size on each page. Change it here and every page follows. */
+section.page-top { padding-top: clamp(2rem, 4vw, 3rem); align-items: start; }
+.page-top .eyebrow { font-size: .85rem; font-weight: 400; letter-spacing: .25em; line-height: 1.75; color: var(--teal); margin: 0 0 .8rem; }
+.page-top h1:not(.eyebrow) { margin: 0 0 .3em; }
+.page-top .rule { margin-bottom: 1.3rem; }
+.page-top .lead { margin-block: 0; color: var(--ink); }
+.video-hero.page-top::after { background: linear-gradient(to bottom, rgba(11,11,13,.6) 0%, rgba(11,11,13,.3) 50%, var(--bg) 100%); }

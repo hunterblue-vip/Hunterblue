@@ -7,6 +7,7 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 - Plain HTML and CSS, hosted on GitHub Pages. There's no build step and no framework.
 - Pages: `index.html` (home), `music.html`, `videos.html`, `art.html`, `odyssey.html`, `about.html`, `thanks.html` (after a form is sent), `404.html`.
 - The header and footer are **copied into every page**. If you change the menu or the footer, change it on every page.
+- Every menu page opens with a `page-top` section: small line (eyebrow), heading, gold rule, line underneath, all in the same place and size. Change it in the `page-top` block at the end of `style.css`, never on one page.
 - After changing a CSS or JS file, bump the `?v=` number on its links in every page so browsers fetch the new copy.
 - Use **relative links** (`music.html`, `assets/...`), so the site works both on the GitHub preview address and on hunter-blue.com.
 - Contact: Home, About, Music, Videos and Art each end with the same **contact section** (`<section id="contact">`: "Work with Hunter", the line, the Email the team button and the signature video), just above the footer. The menu Contact tab goes to Home's (`index.html#contact`). To change the copy or the email address, change it on all five pages.
