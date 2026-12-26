@@ -33,7 +33,7 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 ## Brand
 - From the Hunter Blue Brand Book: **black, gold and royal indigo**, with pink only as a rare pop. All colours and fonts live in the `:root` block at the top of `assets/css/style.css`. To restyle the whole site, change them there.
 - **Text sizes** are the `--fs-` lines in the same `:root` block. Use only those, on every page, never a one-off size.
-- **Heading colours** (26 Dec): small line gold, heading all white, text underneath white. No gold words inside headings; gold is otherwise for buttons, links and lines.
+- **Heading colours** (26 Dec): small line gold, heading white with **one gold word** (`<span class="gold">`), text underneath white. Card titles, picture titles and song names stay white. To make every heading all white, change the one `--accent-word` line in `:root` to `var(--ink)`.
 - Fonts: Cinzel (headings), Montserrat (menus, buttons, labels; stands in for Gotham), Libre Baskerville (body). Loaded from Google Fonts in each page's `<head>`.
 - Logo: `assets/img/brand/hb-diamond.png` (the gold Hb diamond). The indigo pattern band is `assets/img/brand/pattern.jpg`.
 - Album covers live in `assets/img/covers/` (taken from the EPK). Other images in `assets/img/` are temporary copies from the old site, so swap in the originals when they arrive.
