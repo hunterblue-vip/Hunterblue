@@ -19,9 +19,9 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 - Videos live in `assets/js/videos.js` (newest first). To add one, paste one line at the top with the code after "v=" in its YouTube link.
 
 ## Art page
-- `art.html` is a full-screen lookbook: one `<figure class="plate">` line per picture, in order, with the pictures in `assets/img/art/`. The note at the top of the list explains how to add, move or crop one.
+- `art.html` is a lookbook: one big square picture at a time, swiped left and right, and each title and description moves with its picture. There is one `<figure>` line per picture, with the pictures in `assets/img/art/`. The note above the list explains how to add, move or crop one.
 - The current pictures are stand-ins from the EPK and Brand Book until Naz picks the real ones. Nothing is for sale here.
-- Only add titles, years or photographer credits that Naz has confirmed.
+- **The titles and descriptions are made-up drafts** (Sheena, 26 Dec, to show Naz the idea; only the three song titles are real). Before launch, replace them with wording Naz approves and remove the `art-note` line. Never add invented years, photographers or exhibitions.
 
 ## Film & TV page (draft)
 - `film-tv.html` is for people who license music for films, TV and adverts. It isn't in the menu yet and is hidden from Google (`noindex`) until Naz approves it.
@@ -49,5 +49,6 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 - [x] Email inbox: every "Email the team" button and the Odyssey booking email go to **hunterblueteam@gmail.com** (Sheena, 13 Dec). To change it, find and replace that address in `index.html`, `music.html`, `videos.html`, `about.html` and `odyssey.html`.
 - [x] Odyssey booking form now opens a pre-filled email (no Web3Forms needed)
 - [x] Curator.io feed on the home page (TikTok live; add Instagram as a source in the Curator dashboard, no code change)
+- [ ] Art page: Naz's own picture choice, approved titles and descriptions, photographer credits
 - [ ] Original images from the Wix export
 - [ ] At launch: add a `CNAME` file containing `www.hunter-blue.com`, set GitHub Pages' custom domain, and update the DNS at GoDaddy. **Keep the email (MX) records exactly as they are.**
