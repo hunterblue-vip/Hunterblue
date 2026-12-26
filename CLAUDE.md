@@ -42,6 +42,7 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 - **Heading colours** (26 Dec): small line gold, heading white with the **last word in plain gold** (`<span class="gold">`, never a fade), text underneath white. Card titles, picture titles and song names stay white.
 - **Gold is always one flat gold**, `--gold` (#c79a3b): words, buttons, lines and hovers. No fades and no second, lighter or yellower gold (Sheena, 26 Dec).
 - **Sets of short points** (such as "Three ways to work with us") always use `<ul class="points">`: gold line, white title, white text, three across on iPad and stacked on phones. No boxes, no numbers.
+- **Pictures of Naz** are square with rounded corners. Section headings are centred, except on Home, in the contact section and beside the Spotify player.
 - Fonts: Cinzel (headings), Montserrat (menus, buttons, labels; stands in for Gotham), Libre Baskerville (body). Loaded from Google Fonts in each page's `<head>`.
 - Logo: `assets/img/brand/hb-diamond.png` (the gold Hb diamond). The indigo pattern band is `assets/img/brand/pattern.jpg`.
 - Album covers live in `assets/img/covers/` (taken from the EPK). Other images in `assets/img/` are temporary copies from the old site, so swap in the originals when they arrive.
