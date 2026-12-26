@@ -23,7 +23,7 @@
 .reel-song .cover img { width: 100%; aspect-ratio: 1; object-fit: cover; }
 .reel-song .cover i { position: absolute; right: 1rem; bottom: 1rem; min-height: 56px; padding: 0 1.4rem 0 1.1rem; border-radius: 999px; display: flex; align-items: center; gap: .5rem; font: 600 1.15rem var(--sub); color: #0a0a0c; background: var(--gold); box-shadow: 0 6px 24px rgba(0,0,0,.6); transition: transform .2s; }
 .reel-song .cover:hover i { transform: scale(1.08); }
-.reel-song .cover:focus-visible { outline: 3px solid var(--gold-2); outline-offset: 4px; }
+.reel-song .cover:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
 .reel-song .cover svg { width: 24px; fill: #0a0a0c; }
 .reel-song h3 { font-size: var(--fs-h2); margin: 0 0 .9rem; }
 .reel-song p { margin: 0 0 1rem; max-width: 34rem; line-height: 1.55; }
