@@ -53,13 +53,22 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 - Draft notes are shown in `<p class="todo">` boxes. Remove each one when its item is done.
 
 ## Still to do before launch
-- [ ] Hero photo on the home page (currently says "Picture to be added")
+- [x] Home header: the Maharani video (replaces the hero photo)
+- [ ] Music page: a DistroKid HyperFollow `link` for each of the 34 releases in `assets/js/releases.js` (the newest 10 first, as they also show on Home)
+- [ ] Film & TV: Naz's own 5 to 8 songs, the best moment in each, links to the instrumentals and clean versions, and the signed producer and co-writer agreements. Then remove the draft note, delete the `noindex` line and add the page to `sitemap.xml`
+- [ ] Home TikTok row: newest videos are missing (26 Dec). Reconnect TikTok in Curator under Settings, Social Connections (no code change)
 - [x] About page built from Naz's EPK
 - [x] About page video: Full Showreel (swap for his "cute video" if wanted)
 - [ ] Odyssey: promo reel, real show photos, the Odyssey album, EPK request
 - [x] Email inbox: every "Email the team" button and the Odyssey booking email go to **hunterblueteam@gmail.com** (Sheena, 13 Dec). To change it, find and replace that address in `index.html`, `music.html`, `videos.html`, `about.html`, `film-tv.html`, `art.html`, `odyssey.html` and `assets/js/song-rows.js`.
 - [x] Odyssey booking form now opens a pre-filled email (no Web3Forms needed)
 - [x] Curator.io feed on the home page (TikTok live; add Instagram as a source in the Curator dashboard, no code change)
-- [ ] Art page: Naz's own picture choice, approved titles and descriptions, photographer credits, and each photographer's OK to exhibit and sell the pictures
-- [ ] Original images from the Wix export
+- [ ] Art page: Naz's own picture choice, approved titles and descriptions, photographer credits, and each photographer's OK to exhibit and sell the pictures. Naz to confirm the offer of signed, limited edition prints. Then remove the `art-note` line
+- [ ] Original images from the Wix export (save them before Wix is cancelled)
+- [ ] Confirm the web address before launch: hunter-blue.com, or hunterblue.vip with the old address sent to it. The page links and `sitemap.xml` use hunter-blue.com now
 - [ ] At launch: add a `CNAME` file containing `www.hunter-blue.com`, set GitHub Pages' custom domain, and update the DNS at GoDaddy. **Keep the email (MX) records exactly as they are.**
+
+## After launch
+- [ ] Original video files for Maharani and the Full Showreel, so the header videos start faster than YouTube
+- [ ] Audio files for the Film & TV songs, to play on the page instead of YouTube
+- [ ] Instagram beside TikTok on Home, if Naz wants it (added in Curator, no code change)
