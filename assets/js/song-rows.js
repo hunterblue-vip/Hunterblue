@@ -1,5 +1,5 @@
-// Draws the big song rows on the Film & TV page and the Odyssey page. Nothing to edit here:
-// the songs are listed in film-songs.js and odyssey-songs.js. data-songs on the page says which list to use.
+// Draws the big song rows on the Film & TV page. Nothing to edit here:
+// the songs are listed in film-songs.js.
 // Any line a song doesn't have (scene, best...) is simply left out.
 (function () {
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
@@ -14,7 +14,6 @@
       '<a class="cover" href="https://www.youtube.com/watch?v=' + esc(s.video) + (start ? "&amp;t=" + start + "s" : "") + '" data-yt="' + esc(s.video) + '" data-yt-start="' + start + '" target="_blank" rel="noopener" aria-label="Play ' + esc(s.title) + '">' +
       '<img src="' + img + '" alt="" width="600" height="600" loading="lazy"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></svg>Listen</i></a>' +
       '<div class="words"><h3>' + esc(s.title) + "</h3>" +
-      (s.moment ? '<p class="good"><span>In the show</span> ' + esc(s.moment) + "</p>" : "") +
       (s.goodFor ? '<p class="good"><span>Perfect for</span> ' + esc(s.goodFor) + "</p>" : "") +
       (s.scene ? '<p class="scene"><b>Picture it:</b> ' + esc(s.scene) + "</p>" : "") +
       (s.mood ? '<p class="mood"><b>Mood:</b> ' + esc(s.mood) + "</p>" : "") +
