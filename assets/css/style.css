@@ -23,6 +23,7 @@
   --display: "Cinzel", "Libre Baskerville", Georgia, serif;          /* headings */
   --sub: "Montserrat", "Gotham", system-ui, -apple-system, sans-serif; /* menus, buttons, labels */
   --body: "Libre Baskerville", Georgia, serif;                       /* body text */
+  --accent-word: var(--gold); /* the one gold word in each heading. For all-white headings, change this to var(--ink) */
   /* Text sizes: the whole site uses only these. Each grows a little on bigger screens. */
   --fs-h1: clamp(2.4rem, 6vw, 4.6rem);      /* page heading */
   --fs-h2: clamp(1.7rem, 3.6vw, 2.6rem);    /* section heading */
@@ -51,12 +52,12 @@ a:hover { color: var(--teal); }
 .skip:focus { left: 1rem; }
 
 h1, h2, h3 { font-family: var(--display); font-weight: 500; letter-spacing: .04em; line-height: 1.15; text-transform: uppercase; margin: 0 0 .6em; }
-/* Colour rule: small line gold, headings white, text underneath white. Gold is otherwise for buttons and links. */
+/* Colour rule: small line gold, headings white with one gold word (class "gold"), text underneath white. Gold is otherwise for buttons and links. */
 h1 { font-size: var(--fs-h1); }
 h2 { font-size: var(--fs-h2); }
 h3 { font-size: var(--fs-h3); }
 main { font-size: var(--fs-body); }
-.gold { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.gold { color: var(--accent-word); }
 .eyebrow { font-family: var(--sub); letter-spacing: .25em; text-transform: uppercase; color: var(--gold); font-size: var(--fs-eyebrow); margin: 0 0 .8rem; }
 .rule { width: 72px; height: 3px; background: var(--grad); border: 0; margin: 0 0 1.6rem; border-radius: 3px; }
 .center { text-align: center; }
