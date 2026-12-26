@@ -123,11 +123,6 @@ section.alt { background: var(--bg-2); }
 .tile:hover .ph, .tile:hover img { transform: scale(1.03); }
 .tile span { position: absolute; left: 1rem; bottom: 1rem; font-family: var(--sub); letter-spacing: .16em; text-transform: uppercase; background: rgba(0,0,0,.6); padding: .4rem .8rem; border-radius: 6px; }
 
-.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 1rem; margin: 2rem 0 0; padding: 0; list-style: none; }
-.facts li { border-top: 2px solid var(--gold); padding-top: .8rem; }
-.facts strong { display: block; font-family: var(--display); font-size: var(--fs-h3); font-weight: 600; }
-.facts span { color: var(--muted); font-size: var(--fs-small); }
-
 .chips { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; margin: 1rem 0 0; list-style: none; }
 .center .chips { justify-content: center; }
 .chips li { border: 1px solid var(--line); border-radius: 999px; padding: .35rem .9rem; font-size: .9rem; }
@@ -398,7 +393,7 @@ section[id] { scroll-margin-top: 90px; }
 .flow.vids .vid .thumb { aspect-ratio: 1; }
 .flow.vids .vid .thumb img { position: absolute; left: 0; top: -16.7%; width: 100%; height: 133.4%; object-fit: cover; }
 /* Odyssey: the line under the two moods and under the key facts */
-.ody-call { margin: 1.8rem 0 0; }
+.ody-call { margin: clamp(1.8rem, 4vw, 2.6rem) auto 0; max-width: none; text-wrap: balance; }
 /* Odyssey "Coming soon" placeholders: three pictures in a row, and one album */
 .ph.soon { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .7rem; border: 1px solid var(--line); background: radial-gradient(circle at 50% 40%, rgba(76,29,188,.45), transparent 65%), linear-gradient(160deg, #110e22, #0a0a0c); }
 .ph.soon b { font-family: var(--display); font-weight: 600; font-size: var(--fs-h3); line-height: 1.2; letter-spacing: .06em; text-transform: uppercase; color: var(--ink); }
