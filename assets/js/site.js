@@ -89,8 +89,8 @@ document.querySelectorAll("[data-lookbook]").forEach(function (book) {
     ask.className = "ask-link";
     ask.textContent = "Ask about this piece";
     ask.setAttribute("aria-label", "Ask about this piece: " + title);
-    ask.href = "mailto:hunterblueteam@gmail.com?subject=" + encodeURIComponent("Asking about \u201c" + title + "\u201d") +
-      "&body=" + encodeURIComponent("Hi Hunter Blue team,\n\nI'd love to know more about \u201c" + title + "\u201d.\n\n");
+    ask.href = "mailto:hunterblueteam@gmail.com?subject=" + encodeURIComponent("Ask about a piece: " + title) +
+      "&body=" + encodeURIComponent("Hi Hunter Blue team,\n\nI'd love to know more about \"" + title + "\".\n\nI'd like to (exhibit it / buy a print / something else): \nMy name and city: \n\nThank you!");
     p.querySelector("figcaption").appendChild(ask);
   });
   var now = 0, waiting = false;
