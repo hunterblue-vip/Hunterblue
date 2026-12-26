@@ -26,7 +26,7 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 - **The titles and descriptions are made-up drafts** (Sheena, 26 Dec, to show Naz the idea; only the three song titles are real). Before launch, replace them with wording Naz approves and remove the `art-note` line. Never add invented years, photographers or exhibitions.
 
 ## Odyssey page
-- `odyssey.html` sells the show to **promoters and venues**. It matches `film-tv.html` and `art.html` (Sheena, 26 Dec): all the selling at the top, then the pictures, then the album, then the booking form. All three sales pages share `assets/css/film-tv.css`.
+- `odyssey.html` sells the show to **promoters and venues**. It matches `film-tv.html` and `art.html` (Sheena, 26 Dec): all the selling at the top (the full pitch, "Two moods, one show", then "The essentials"), then the pictures, then the album, then the booking form. **Say each thing once**: the page used to repeat itself (Sheena, 26 Dec). All three sales pages share `assets/css/film-tv.css`.
 - **Pictures** ("Preview the magic") are three "Coming soon" placeholders in a row, and the **soundtrack** is one placeholder for a single Odyssey album. Leave them as placeholders until Naz's team supply the real ones: no stand-in photos, no list of his existing songs, no swiping (Sheena, 26 Dec). The notes in the page explain how to fill each one.
 
 ## Film & TV page (draft)
