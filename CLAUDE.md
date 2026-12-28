@@ -28,7 +28,7 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 
 ## Odyssey page
 - `odyssey.html` sells the show to **promoters and venues**. It matches `film-tv.html` and `art.html` (Sheena, 26 Dec): all the selling at the top (the full pitch, "Two moods, one show", then "The essentials"), then the pictures, then the album, then the booking form. **Say each thing once**: the page used to repeat itself (Sheena, 26 Dec). All three sales pages share `assets/css/film-tv.css`.
-- **Pictures** ("Preview the magic") are three "Coming soon" placeholders in a row, and the **soundtrack** is one placeholder for a single Odyssey album. Leave them as placeholders until Naz's team supply the real ones: no stand-in photos, no list of his existing songs, no swiping (Sheena, 26 Dec). The notes in the page explain how to fill each one.
+- **Pictures** ("Preview the magic") are three "Coming soon" placeholders in a row, and the **soundtrack** is one placeholder for a single Odyssey album. Leave them as placeholders until Naz's team supply the real ones: no stand-in photos, no list of his existing songs, no swiping (Sheena, 26 Dec). The three are two show photos and one backstage picture. **Photos and the album only: no reels on this page.** Reels and other content go on Home (Sheena, 28 Dec). The notes in the page explain how to fill each one.
 
 ## Film & TV page (draft)
 - `film-tv.html` is for people who license music for films, TV and adverts. It's in the menu (Sheena, 26 Dec) but hidden from Google (`noindex`) until Naz approves it. Keep its words plain (no film jargon) (Sheena, 26 Dec).
@@ -60,7 +60,7 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 - [ ] Home TikTok row: newest videos are missing (26 Dec). Reconnect TikTok in Curator under Settings, Social Connections (no code change)
 - [x] About page built from Naz's EPK
 - [x] About page video: Full Showreel (swap for his "cute video" if wanted)
-- [ ] Odyssey: promo reel, real show photos, the Odyssey album, EPK request
+- [ ] Odyssey: two real show photos, one backstage picture, the Odyssey album, EPK request (no reel, Sheena, 28 Dec)
 - [x] Email inbox: every "Email the team" button and the Odyssey booking email go to **hunterblueteam@gmail.com** (Sheena, 13 Dec). To change it, find and replace that address in `index.html`, `music.html`, `videos.html`, `about.html`, `film-tv.html`, `art.html`, `odyssey.html` and `assets/js/song-rows.js`.
 - [x] Odyssey booking form now opens a pre-filled email (no Web3Forms needed)
 - [x] Curator.io feed on the home page (TikTok live; add Instagram as a source in the Curator dashboard, no code change)
