@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Look for pictures without the watermark
         run: |
-          missing=$(find assets/img/art -type f -exec grep -L "HB-WATERMARKED" {} +)
+          missing=$(find assets/img/art assets/img/share/art.jpg -type f -exec grep -L "HB-WATERMARKED" {} +)
           if [ -n "$missing" ]; then
             echo "::error::No watermark on: $(echo $missing). Run tools/watermark.py on the original from Google Drive."
             exit 1

@@ -50,7 +50,7 @@ The team tracks everything in Google Sheets, in the team Google Drive. Keep them
 - The "Start here" page in each Drive folder has the full rules, under "Notes for Claude". If you can't reach Google Sheets, say so and list what still needs writing down.
 
 ## Being found (Google, AI tools and shared links)
-- **Share pictures** (shown when a link is sent on WhatsApp or LinkedIn) are in `assets/img/share/`, 1200 x 630: `home.jpg` for most pages, and one each for Art, Odyssey and Film & TV.
+- **Share pictures** (shown when a link is sent on WhatsApp or LinkedIn) are in `assets/img/share/`, 1200 x 630: `home.jpg` for most pages, and one each for Art, Odyssey and Film & TV. The photo in `art.jpg` has the watermark too, and the GitHub check looks for it. If you remake it, use a picture already marked by `tools/watermark.py` and save it with the comment `HB-WATERMARKED`.
 - **Fact labels**: Home, Odyssey and Film & TV have a hidden `application/ld+json` block in the `<head>`. `llms.txt` is a short fact sheet for AI tools. If a fact changes on a page (dates, show length, links), change it in both. Only put in facts that are on the page.
 - **Art is hidden from Google** (`noindex`) until Naz approves the picture titles.
 - Film & TV songs are also in a plain list inside `film-tv.html`, for AI tools that can't read `film-songs.js`. When a song changes, change both.
