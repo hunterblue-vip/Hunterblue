@@ -1,0 +1,20 @@
+# Fails if any picture on the Art page has not been through tools/watermark.py
+name: Art pictures have the watermark
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Look for pictures without the watermark
+        run: |
+          missing=$(find assets/img/art -type f -exec grep -L "HB-WATERMARKED" {} +)
+          if [ -n "$missing" ]; then
+            echo "::error::No watermark on: $(echo $missing). Run tools/watermark.py on the original from Google Drive."
+            exit 1
+          fi
+          echo "Every art picture has the watermark."
