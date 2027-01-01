@@ -35,6 +35,17 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 - Its songs live in `assets/js/film-songs.js`, one block per song. Fill in `best` (e.g. "1:12") and the play button starts there. Its styles are in `assets/css/film-tv.css`. `assets/js/song-rows.js` draws the songs on this page, so there is nothing to edit in it. It also makes each song's "License this song" email link from its title.
 - Only say a song has an instrumental or clean version once Naz confirms it.
 
+## Keep the Google Sheets in step
+The team tracks everything in Google Sheets, in the team Google Drive. Keep them up to date **without being asked** (Sheena, 1 Jan), in the same chat as the website change. Say what you'll write, wait for a yes, then do it.
+- Each page is filled from its own list. Where a list asks "Ready for the site?", use only the ones marked Yes. Use the wording in the list:
+  - Art page: "Artwork list for website"
+  - Odyssey page: "Odyssey photo list for website" and "Album details for website"
+  - Film & TV page: "Song list for website"
+  - Music page links: "DistroKid links for website"
+- Once Naz says the page looks right, choose Yes under "On the site now" for each one you added (the DistroKid list has no such column). Then tick the job in that folder's to-do list.
+- If Naz changes a title, a story or a credit on the site, change it in the list too, so the two always match. If something comes off the site, change its row to No.
+- The "Start here" page in each Drive folder has the full rules, under "Notes for Claude". If you can't reach Google Sheets, say so and list what still needs writing down.
+
 ## Brand
 - From the Hunter Blue Brand Book: **black, gold and royal indigo**, with pink only as a rare pop. All colours and fonts live in the `:root` block at the top of `assets/css/style.css`. To restyle the whole site, change them there.
 - **Text sizes** are the `--fs-` lines in the same `:root` block. Use only those, on every page, never a one-off size.
