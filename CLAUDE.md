@@ -31,7 +31,7 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 - **Pictures** ("Preview the magic") are three "Coming soon" placeholders in a row, and the **soundtrack** is one placeholder for a single Odyssey album. Leave them as placeholders until Naz's team supply the real ones: no stand-in photos, no list of his existing songs, no swiping (Sheena, 26 Dec). The three are two show photos and one backstage picture. **Photos and the album only: no reels on this page.** Reels and other content go on Home (Sheena, 28 Dec). The notes in the page explain how to fill each one.
 
 ## Film & TV page (draft)
-- `film-tv.html` is for people who license music for films, TV and adverts. It's in the menu (Sheena, 26 Dec) but hidden from Google (`noindex`) until Naz approves it. Keep its words plain (no film jargon) (Sheena, 26 Dec).
+- `film-tv.html` is for people who license music for films, TV and adverts. For launch it is **out of the menu** and hidden from Google (`noindex`) until its real songs and sign-offs are in (Sheena, 1 Jan). To put it back, add `<li><a href="film-tv.html">Film &amp; TV</a></li>` between Videos and Art in the menu on every page (`/film-tv.html` in `404.html`). Keep its words plain (no film jargon) (Sheena, 26 Dec).
 - Its songs live in `assets/js/film-songs.js`, one block per song. Fill in `best` (e.g. "1:12") and the play button starts there. Its styles are in `assets/css/film-tv.css`. `assets/js/song-rows.js` draws the songs on this page, so there is nothing to edit in it. It also makes each song's "License this song" email link from its title.
 - Only say a song has an instrumental or clean version once Naz confirms it.
 
@@ -73,7 +73,7 @@ The team tracks everything in Google Sheets, in the team Google Drive. Keep them
 ## Still to do before launch
 - [x] Home header: the Maharani video (replaces the hero photo)
 - [ ] Music page: a DistroKid HyperFollow `link` for each of the 34 releases in `assets/js/releases.js` (the newest 10 first, as they also show on Home)
-- [ ] Film & TV: Naz's own 5 to 8 songs, the best moment in each, links to the instrumentals and clean versions, and the signed producer and co-writer agreements. Then remove the draft note, delete the `noindex` line and add the page to `sitemap.xml` and `llms.txt`
+- [ ] Film & TV: Naz's own 5 to 8 songs, the best moment in each, links to the instrumentals and clean versions, and the signed producer and co-writer agreements. Then remove the draft note, delete the `noindex` line, put the page back in the menu and add it to `sitemap.xml` and `llms.txt`
 - [ ] Home TikTok row: newest videos are missing (26 Dec). Reconnect TikTok in Curator under Settings, Social Connections (no code change)
 - [x] About page built from Naz's EPK
 - [x] About page video: Full Showreel (swap for his "cute video" if wanted)
