@@ -46,6 +46,12 @@ The team tracks everything in Google Sheets, in the team Google Drive. Keep them
 - If Naz changes a title, a story or a credit on the site, change it in the list too, so the two always match. If something comes off the site, change its row to No.
 - The "Start here" page in each Drive folder has the full rules, under "Notes for Claude". If you can't reach Google Sheets, say so and list what still needs writing down.
 
+## Being found (Google, AI tools and shared links)
+- **Share pictures** (shown when a link is sent on WhatsApp or LinkedIn) are in `assets/img/share/`, 1200 x 630: `home.jpg` for most pages, and one each for Art, Odyssey and Film & TV.
+- **Fact labels**: Home, Odyssey and Film & TV have a hidden `application/ld+json` block in the `<head>`. `llms.txt` is a short fact sheet for AI tools. If a fact changes on a page (dates, show length, links), change it in both. Only put in facts that are on the page.
+- **Art is hidden from Google** (`noindex`) until Naz approves the picture titles.
+- Film & TV songs are also in a plain list inside `film-tv.html`, for AI tools that can't read `film-songs.js`. When a song changes, change both.
+
 ## Brand
 - From the Hunter Blue Brand Book: **black, gold and royal indigo**, with pink only as a rare pop. All colours and fonts live in the `:root` block at the top of `assets/css/style.css`. To restyle the whole site, change them there.
 - **Text sizes** are the `--fs-` lines in the same `:root` block. Use only those, on every page, never a one-off size.
@@ -67,7 +73,7 @@ The team tracks everything in Google Sheets, in the team Google Drive. Keep them
 ## Still to do before launch
 - [x] Home header: the Maharani video (replaces the hero photo)
 - [ ] Music page: a DistroKid HyperFollow `link` for each of the 34 releases in `assets/js/releases.js` (the newest 10 first, as they also show on Home)
-- [ ] Film & TV: Naz's own 5 to 8 songs, the best moment in each, links to the instrumentals and clean versions, and the signed producer and co-writer agreements. Then remove the draft note, delete the `noindex` line and add the page to `sitemap.xml`
+- [ ] Film & TV: Naz's own 5 to 8 songs, the best moment in each, links to the instrumentals and clean versions, and the signed producer and co-writer agreements. Then remove the draft note, delete the `noindex` line and add the page to `sitemap.xml` and `llms.txt`
 - [ ] Home TikTok row: newest videos are missing (26 Dec). Reconnect TikTok in Curator under Settings, Social Connections (no code change)
 - [x] About page built from Naz's EPK
 - [x] About page video: Full Showreel (swap for his "cute video" if wanted)
@@ -75,9 +81,9 @@ The team tracks everything in Google Sheets, in the team Google Drive. Keep them
 - [x] Email inbox: every "Email the team" button and the Odyssey booking email go to **hunterblueteam@gmail.com** (Sheena, 13 Dec). To change it, find and replace that address in `index.html`, `music.html`, `videos.html`, `about.html`, `film-tv.html`, `art.html`, `odyssey.html` and `assets/js/song-rows.js`.
 - [x] Odyssey booking form now opens a pre-filled email (no Web3Forms needed)
 - [x] Curator.io feed on the home page (TikTok live; add Instagram as a source in the Curator dashboard, no code change)
-- [ ] Art page: Naz's own picture choice, approved titles and descriptions, photographer credits, and each photographer's OK to exhibit and sell the pictures. Naz to confirm the offer of signed, limited edition prints. Then remove the `art-note` line
+- [ ] Art page: Naz's own picture choice, approved titles and descriptions, photographer credits, and each photographer's OK to exhibit and sell the pictures. Naz to confirm the offer of signed, limited edition prints. Then remove the `art-note` line, delete the `noindex` line and add the page to `sitemap.xml` and `llms.txt`
 - [ ] Original images from the Wix export (save them before Wix is cancelled)
-- [ ] Confirm the web address before launch: hunter-blue.com, or hunterblue.vip with the old address sent to it. The page links and `sitemap.xml` use hunter-blue.com now
+- [ ] Confirm the web address before launch: hunter-blue.com, or hunterblue.vip with the old address sent to it. The page links, share pictures, fact labels, `sitemap.xml`, `robots.txt` and `llms.txt` use hunter-blue.com now: find and replace them all
 - [ ] At launch: add a `CNAME` file containing `www.hunter-blue.com`, set GitHub Pages' custom domain, and update the DNS at GoDaddy. **Keep the email (MX) records exactly as they are.**
 
 ## After launch
