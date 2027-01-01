@@ -84,7 +84,7 @@ The team tracks everything in Google Sheets, in the team Google Drive. Keep them
 - [ ] Art page: Naz's own picture choice, approved titles and descriptions, photographer credits, and each photographer's OK to exhibit and sell the pictures. Naz to confirm the offer of signed, limited edition prints. Then remove the `art-note` line, delete the `noindex` line and add the page to `sitemap.xml` and `llms.txt`
 - [ ] Original images from the Wix export (save them before Wix is cancelled)
 - [x] Web address: **hunterblue.vip** (Sheena, 28 Dec). The page links, share pictures, fact labels, `sitemap.xml`, `robots.txt` and `llms.txt` all use it
-- [ ] At launch, in this order: save hunterblue.vip as the custom domain in GitHub (Settings, Pages; needs Naz's login, and GitHub adds the `CNAME` file itself), add the DNS records in Cloudflare, tick Enforce HTTPS, then forward hunter-blue.com from GoDaddy. **Write down the email (MX) records first and keep them exactly as they are:** GoDaddy forwarding can switch the nameservers, which would stop the @hunter-blue.com email
+- [ ] At launch, in this order: save hunterblue.vip as the custom domain in GitHub (Settings, Pages; needs Naz's login, and GitHub adds the `CNAME` file itself), add the DNS records in Cloudflare, tick Enforce HTTPS, then forward hunter-blue.com from GoDaddy. Nobody uses the @hunter-blue.com email (Sheena, 1 Jan), so its old email records don't need keeping. First check that no login Naz still needs (GoDaddy, Wix, DistroKid) uses that address
 
 ## After launch
 - [ ] Original video files for Maharani and the Full Showreel, so the header videos start faster than YouTube
