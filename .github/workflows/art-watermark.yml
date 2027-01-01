@@ -1,5 +1,5 @@
-# Fails if any picture on the Art page has not been through tools/watermark.py
-name: Art pictures have the watermark
+# Fails if any picture on the Art page has not been through tools/watermark.py, or is too big for the website
+name: Art pictures are small and have the watermark
 on:
   push:
   pull_request:
@@ -18,3 +18,22 @@ jobs:
             exit 1
           fi
           echo "Every art picture has the watermark."
+      - name: Look for pictures that are too big
+        run: |
+          pip install --quiet pillow
+          python3 - <<'PY'
+          import os, sys
+          from PIL import Image
+          folder = "assets/img/art"
+          bad = []
+          for name in sorted(os.listdir(folder)):
+              path = os.path.join(folder, name)
+              wide, high = Image.open(path).size
+              kb = os.path.getsize(path) // 1024
+              if max(wide, high) > 1200 or kb > 700:
+                  bad.append(f"{name} ({wide} x {high}, {kb} KB)")
+          if bad:
+              print("::error::Too big for the website: " + ", ".join(bad) + ". Run tools/watermark.py on the original from Google Drive.")
+              sys.exit(1)
+          print("Every art picture is website size.")
+          PY
