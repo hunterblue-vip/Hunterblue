@@ -9,7 +9,7 @@ Naz edits it by asking Claude, often from an iPad. Keep changes simple, explain 
 - The header and footer are **copied into every page**. If you change the menu or the footer, change it on every page.
 - Every menu page opens with a `page-top` section: small line (eyebrow), heading, gold rule, line underneath, all in the same place and size. Change it in the `page-top` block at the end of `style.css`, never on one page.
 - After changing a CSS or JS file, bump the `?v=` number on its links in every page so browsers fetch the new copy.
-- Use **relative links** (`music.html`, `assets/...`), so the site works both on the GitHub preview address and on hunter-blue.com.
+- Use **relative links** (`music.html`, `assets/...`), so the site works both on the GitHub preview address and on hunterblue.vip.
 - Contact: Home, About, Music, Videos and Art each end with the same **contact section** (`<section id="contact">`: "Work with Hunter", the line, the Email the team button and the signature video), just above the footer. The menu Contact tab goes to Home's (`index.html#contact`). To change the copy or the email address, change it on all five pages.
 - **Email buttons**: write them as normal `mailto:` links. On computers, `assets/js/site.js` shows a small box for every one (Gmail, Outlook, email app or copy the message), and for the Odyssey booking form (Sheena, 26 Dec). Phones and iPads open their email app as usual. New songs and pictures get it automatically.
 - The folders `about-hunter/`, `news/`, `get-more/`, `music-downloads/`, `visual-stories/`, `stylist/`, `music/` and `video/` are redirects from the old Wix site. Keep them.
@@ -86,8 +86,8 @@ The team tracks everything in Google Sheets, in the team Google Drive. Keep them
 - [x] Curator.io feed on the home page (TikTok live; add Instagram as a source in the Curator dashboard, no code change)
 - [ ] Art page: Naz's titles and stories, Aidan Tobias's signed release and credit, and a separate agreement with Aidan before any prints are sold. Naz to confirm the offer of signed, limited edition prints. Then remove the `art-note` line, delete the `noindex` line and add the page to `sitemap.xml` and `llms.txt`
 - [ ] Original images from the Wix export (save them before Wix is cancelled)
-- [ ] Confirm the web address before launch: hunter-blue.com, or hunterblue.vip with the old address sent to it. The page links, share pictures, fact labels, `sitemap.xml`, `robots.txt` and `llms.txt` use hunter-blue.com now: find and replace them all
-- [ ] At launch: add a `CNAME` file containing `www.hunter-blue.com`, set GitHub Pages' custom domain, and update the DNS at GoDaddy. **Keep the email (MX) records exactly as they are.**
+- [x] Web address: **hunterblue.vip** (Sheena, 28 Dec). The page links, share pictures, fact labels, `sitemap.xml`, `robots.txt` and `llms.txt` all use it
+- [ ] At launch, in this order: save hunterblue.vip as the custom domain in GitHub (Settings, Pages; needs Naz's login, and GitHub adds the `CNAME` file itself), add the DNS records in Cloudflare, tick Enforce HTTPS, then forward hunter-blue.com from GoDaddy. Nobody uses the @hunter-blue.com email (Sheena, 1 Jan), so its old email records don't need keeping. First check that no login Naz still needs (GoDaddy, Wix, DistroKid) uses that address
 
 ## After launch
 - [ ] Original video files for Maharani and the Full Showreel, so the header videos start faster than YouTube

@@ -151,7 +151,7 @@ document.querySelectorAll("form[data-mailto-form]").forEach(function (form) {
       if (el.value.trim()) lines.push(el.name + ": " + el.value.trim());
     });
     if (get("Message")) lines.push("", get("Message"));
-    lines.push("", "(Sent from the Odyssey page on hunter-blue.com)");
+    lines.push("", "(Sent from the Odyssey page on hunterblue.vip)");
     var mail = "mailto:" + to + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n"));
     if (!window.chooseEmail(mail)) location.href = mail;
   });
